@@ -95,6 +95,113 @@ select{width:100%;padding:12px 14px;font:15px Inter,sans-serif;border:1.5px soli
 @keyframes gx{from{transform:scaleX(0)}}
 @media(max-width:600px){.g2{grid-template-columns:1fr}}
 .sgi{cursor:pointer;padding:8px 10px!important;border-radius:10px}.sgi:hover{background:var(--pl)}
+/* ===== COMPACT + CLEAN LAYOUT ===== */
+html,body{overflow-x:hidden}
+body{font-size:10.5px}
+.i{width:18px;height:18px}
+.btn{padding:9px 14px;font-size:13px;border-radius:10px;gap:6px}
+.btn.sm{padding:6px 10px;font-size:12px;border-radius:8px}
+input,textarea,select{padding:9px 12px;font-size:14px;border-radius:10px}
+.ig span{padding:9px 10px;border-radius:10px 0 0 10px}
+.ig input{border-radius:0 10px 10px 0}
+.f{margin-bottom:9px}.f label{font-size:12px;margin-bottom:4px}
+.cd{padding:14px;border-radius:14px;margin-bottom:12px}
+.cd h3{font-size:14px;margin-bottom:10px}
+.ab{width:36px;height:36px;border-radius:10px;font-size:14px}
+.hd{margin-bottom:12px;gap:8px}
+.hd h2{font-size:19px}
+.hd p{font-size:12.5px}
+.rw{padding:9px 0;gap:10px}
+.rw>div{min-width:0}
+.pill{font-size:11px;padding:2px 8px}
+.ch{padding:6px 11px;font-size:12px;margin:5px 4px 5px 0}
+.tb{margin-bottom:2px}
+.tb>input{min-width:0}
+.st b{font-size:18px}
+.sg>*{min-width:0}
+.md{padding:22px 18px;border-radius:20px}
+.tt b{font-size:22px}
+.ln{padding:8px 0}
+.qt button{width:26px;height:26px;border-radius:8px}
+.tl{grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px}
+.t{padding:9px 10px;border-radius:12px}
+.t b{font-size:13px}
+.kv{font-size:13px}
+.em{padding:18px 10px}
+.em .i{width:34px;height:34px}
+
+@media(max-width:900px){
+  .top{padding:10px 12px;gap:8px}
+  .top h1{font-size:17px}
+  .top .logo{width:34px;height:34px;border-radius:10px}
+  .top .logo .i{width:18px;height:18px}
+  .ib,.av{width:34px;height:34px;border-radius:10px;font-size:14px}
+  .av{border-radius:50%}
+  .ib .i{width:17px;height:17px}
+  main{padding:2px 12px 92px}
+
+  /* stat cards: 2x2, screen ke andar */
+  .sg{gap:10px;margin-bottom:12px}
+  .cd.st{padding:11px;gap:9px;margin-bottom:0;min-width:0}
+  .cd.st .ab{width:34px;height:34px}
+  .cd.st>div:last-child{min-width:0}
+  .cd.st small{font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .cd.st b{font-size:15.5px;word-break:break-word}
+
+  /* header buttons ek row mein */
+  .hd>.acts{width:100%;flex-wrap:wrap}
+  .hd>.acts .btn{flex:1;min-width:0;padding:8px 10px;font-size:12.5px;white-space:nowrap}
+  .hd>.btn{padding:8px 12px}
+  .hd>.acts .sg2{flex:1.2}
+  .sg2 button{padding:8px;font-size:13px}
+
+  /* customer profile card */
+  .cd.st[style]{flex-wrap:wrap;margin-bottom:12px!important}
+  .cd.st[style] .ab{width:42px!important;height:42px!important;font-size:16px!important}
+  .cd.st[style]>div:nth-child(2){flex:1;min-width:0}
+  .cd.st[style] b{font-size:16px!important}
+  .cd.st[style] .mu{font-size:12px}
+  .cd.st[style] .pill{margin-left:0!important;font-size:12px!important}
+
+  /* bottom nav */
+  .bnav{left:8px;right:8px;padding:4px;border-radius:16px;bottom:calc(8px + env(safe-area-inset-bottom))}
+  .bnav .nv{font-size:10px;padding:6px 0;min-width:0;gap:1px}
+  .bnav .nv .i{width:19px;height:19px}
+
+  /* chart */
+  .cd svg[viewBox="0 0 700 192"]{max-height:150px}
+}
+@media(max-width:600px){
+  .g2{gap:0 10px}
+  .row2{grid-template-columns:1fr 90px auto}
+}
+/* ===== PROFESSIONAL POLISH ===== */
+body{font-size:9px;line-height:1.45}
+.sm{font-size:11.5px}
+.btn{box-shadow:0 2px 8px -3px color-mix(in srgb,var(--ac) 70%,transparent)}
+.btn.sm,.btn.wa.sm{box-shadow:none}
+.btn.wa{box-shadow:none}
+.btn.ic{width:36px;height:34px;padding:0;flex:none}
+input,select,textarea{font-size:14px;padding:10px 12px}
+.cd{padding:16px}
+.hd h2{font-size:20px}
+.row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:12px;row-gap:10px;align-items:center;padding:13px 0;border-bottom:1px solid var(--bd)}
+.row:last-child{border-bottom:0;padding-bottom:2px}
+.row .inf{min-width:0}
+.row .inf b{display:block;font-size:13.5px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row .inf .items{margin-top:3px;opacity:.85}
+.row .amt{display:flex;flex-direction:column;align-items:flex-end;gap:4px;text-align:right}
+.row .amt b{font-size:13.5px;font-weight:700}
+.row .ac{grid-column:1/-1;display:flex;align-items:center;justify-content:flex-end;gap:8px}
+.row .ac .pill{margin-right:auto}
+.row.r2 .ac{grid-column:auto}
+.pill.mt{margin-top:5px}
+.ab.ok{background:var(--ok);color:#fff}
+.tb>input{flex:1 1 100%}
+.tb>div{display:flex;gap:8px}
+.tb .ch{margin:0}
+.ch{padding:7px 14px}
+@media(max-width:900px){main{padding:2px 12px 120px}}
 </style>
 </head>
 <body>
@@ -167,7 +274,7 @@ firebase.initializeApp(firebaseConfig);
 try{firebase.database.INTERNAL.forceLongPolling()}catch(e){}
 const auth=firebase.auth(),db=firebase.database();
 const $=(s,r=document)=>r.querySelector(s);
-const S={p:{},items:{},bills:{},cust:{},cart:[],tab:'bill',mode:'login',ready:false,c:{phone:'',name:''},q:'',cq:'',iq:'',vq:'',vf:'all',disc:0,dt:'flat',pay:'Cash',adv:0,notes:'',rng:7,cf:'all',pays:{},led:{byB:{},byC:{}},ref:null,busy:false,online:false,uid:null,pend:0,failed:[]};
+const S={p:{},items:{},bills:{},cust:{},cart:[],tab:'bill',mode:'login',ready:false,c:{phone:'',name:''},q:'',cq:'',iq:'',vq:'',vf:'all',disc:0,dt:'flat',pay:'Cash',adv:0,notes:'',rng:7,cf:'all',pays:{},led:{byB:{},byC:{}},ref:null,busy:false,online:false,uid:null,pend:0,failed:[],pq:{},pb:[],pp:[]};
 db.ref('.info/connected').on('value',s=>{S.online=!!s.val();console.log('Firebase DB connected:',S.online);syncUI();if(S.online&&S.ready)syncOut()});
 const I=n=>`<svg class="i"><use href="#i-${n}"/></svg>`;
 const CUR={INR:'en-IN',USD:'en-US',EUR:'en-IE',GBP:'en-GB',AED:'en-AE',SAR:'en-SA',AUD:'en-AU',CAD:'en-CA',SGD:'en-SG',PKR:'en-PK',BDT:'en-BD',NPR:'en-NP',LKR:'en-LK',NGN:'en-NG',ZAR:'en-ZA'};
@@ -176,6 +283,9 @@ const r2=x=>Math.round((+x||0)*100)/100;
 const CC=()=>String(S.p.cc||'91').replace(/\D/g,'');
 const waNum=p=>CC()+String(p).replace(/\D/g,'').replace(/^0+/,'');
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* ---- security validators (XSS defence for logo / colour / restored data) ---- */
+const okCol=c=>typeof c==='string'&&/^#([0-9a-f]{3}|[0-9a-f]{6})$/i.test(c);
+const okLogo=s=>typeof s==='string'&&s.length<400000&&/^data:image\/jpeg;base64,[A-Za-z0-9+\/=]+$/.test(s);
 const fd=t=>new Date(t).toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric'});
 const ft=t=>new Date(t).toLocaleString('en-GB',{day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'});
 const ago=t=>{const m=(Date.now()-t)/6e4;return m<1?'just now':m<60?Math.floor(m)+' min ago':m<1440?Math.floor(m/60)+' h ago':Math.floor(m/1440)+' d ago'};
@@ -194,7 +304,7 @@ const TPN=['Festival sale','Spend & save','Loyalty thanks'];
 const EM={'auth/invalid-credential':'Incorrect email or password','auth/invalid-email':'Please enter a valid email address','auth/email-already-in-use':'This email is already registered — please sign in','auth/weak-password':'Password must be at least 6 characters','auth/operation-not-allowed':'Enable Email/Password in Firebase Console → Authentication','auth/unauthorized-domain':'Add this domain in Firebase → Authentication → Settings → Authorized domains','auth/network-request-failed':'Network error — please check your internet connection','auth/operation-not-supported-in-this-environment':'Do not open the file directly — run it from localhost or a hosting URL','auth/too-many-requests':'Too many attempts — please try again later'};
 try{document.documentElement.dataset.theme=localStorage.getItem('th')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')}catch(e){}
 function theme(){const d=document.documentElement,n=d.dataset.theme==='dark'?'light':'dark';d.dataset.theme=n;try{localStorage.setItem('th',n)}catch(e){}}
-function accent(c){document.documentElement.style.setProperty('--ac',c||'#4f46e5')}
+function accent(c){document.documentElement.style.setProperty('--ac',okCol(c)?c:'#4f46e5')}
 function diag(m){const d=$('#dg');d.innerHTML=m;d.hidden=!m}
 function toast(m,t){const e=document.createElement('div');e.className='to '+(t||'');e.textContent=m;$('#ts').appendChild(e);setTimeout(()=>e.remove(),3200)}
 if(location.protocol==='file:')diag('⚠️ You opened the file directly — sign-in will not work. Run it from <b>localhost</b> or a hosting URL (VS Code Live Server or <code>npx serve</code>).');
@@ -211,15 +321,17 @@ async function submitAuth(e){e.preventDefault();const b=$('#ab');b.classList.add
   catch(x){toast(EM[x.code]||x.message,'er')}
   b.classList.remove('load')}
 auth.onAuthStateChanged(u=>{
-  if(!u){if(S.ref)S.ref.off();S.ref=null;S.ready=false;DR=null;S.busy=false;S.uid=null;S.pend=0;S.failed=[];$('#au').hidden=false;$('#app').hidden=true;return}
+  if(!u){if(S.ref)S.ref.off();S.ref=null;S.ready=false;DR=null;S.busy=false;S.uid=null;S.pend=0;S.failed=[];S.pq={};S.pb=[];S.pp=[];S.migBusy=false;$('#au').hidden=false;$('#app').hidden=true;return}
   $('#au').hidden=true;$('#app').hidden=false;$('#av').textContent=(u.email||'E')[0].toUpperCase();
-  S.uid=u.uid;S.abDone=false;S.ref=db.ref('shops/'+u.uid);S.ready=false;S.seen=false;render(true);
+  S.uid=u.uid;S.abDone=false;S.migBusy=false;S.ref=db.ref('shops/'+u.uid);S.ready=false;S.seen=false;render(true);
   const boot=m=>{if(S.ready)return;S.ready=true;diag(m);render(true)};
   setTimeout(()=>boot('⏱️ Unable to reach the database. Check: (1) Realtime Database exists and the URL is correct, (2) VPN / ad-blocker is not blocking <b>firebasedatabase.app</b>, (3) Rules are published. Open F12 → Console for details.'),7000);
-  S.ref.on('value',s=>{const v=s.val()||{};S.p=v.profile||{};S.items=Object.fromEntries(Object.entries(v.items||{}).filter(([k,i])=>i&&i.name));S.bills=v.bills||{};S.cust=v.customers||{};S.pays=v.payments||{};Object.entries(S.bills).forEach(([k,b])=>{b.id=k;b.items=b.items||[]});ledger();
+  S.ref.on('value',s=>{const v=s.val()||{};S.p=v.profile||{};
+    if(!okLogo(S.p.logo))S.p.logo='';if(!okCol(S.p.color))delete S.p.color; // never trust stored logo / colour
+    S.items=Object.fromEntries(Object.entries(v.items||{}).filter(([k,i])=>i&&i.name));S.bills=v.bills||{};S.cust=v.customers||{};S.pays=v.payments||{};Object.entries(S.bills).forEach(([k,b])=>{b.id=k;b.items=b.items||[]});Object.entries(S.pays).forEach(([k,p])=>{if(p)p.id=k});ledger();
     accent(S.p.color);const first=!S.seen;S.seen=true;diag('');if(first&&!S.p.name)S.tab='shop';
     if(!S.ready){S.ready=true;render(true)}else render(first);afterData()},
-    e=>{console.error('DB error',e);boot('🔒 Database permission denied. In Firebase Console → Realtime Database → Rules, publish: <code>{"rules":{"shops":{"$uid":{".read":"auth.uid===$uid",".write":"auth.uid===$uid"}}}}</code>')});
+    e=>{console.error('DB error',e);boot('🔒 Database permission denied. Check that the published Realtime Database rules match database.rules.json (shops/$uid read/write only for the owner).')});
 });
 
 /* ---------- RENDER ---------- */
@@ -250,7 +362,7 @@ dash(){
   <div class="sg">${[['Revenue ('+N+'d)',rev,1,'chart'],['Invoices',bills.length,0,'receipt'],['Avg. invoice',bills.length?rev/bills.length:0,1,'file'],['Outstanding credit',out,1,'users']].map(([l,v,m,ic])=>`<div class="cd st"><div class="ab">${I(ic)}</div><div><small>${l}</small><b data-n="${v}" data-m="${m}">0</b></div></div>`).join('')}</div>
   <div class="cd"><h3>${I('chart')}Sales trend — last ${N} days</h3><svg viewBox="0 0 700 192" style="width:100%"><defs><linearGradient id="gg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--ac)"/><stop offset="1" style="stop-color:color-mix(in srgb,var(--ac) 70%,#000)"/></linearGradient></defs>${bars}</svg></div>
   <div class="g2" style="align-items:start"><div class="cd"><h3>${I('box')}Top selling items</h3>${top.length?top.map(([n,o])=>bar(esc(n)+' <span class="mu sm">×'+o.q+'</span>',fm(o.v),o.v/tm*100)).join(''):'<p class="mu sm">No sales in this period.</p>'}</div>
-  <div class="cd"><h3>${I('receipt')}Payment methods</h3>${pms.length?pms.map(([n,v])=>bar(n,fm(v),v/pt*100)).join(''):'<p class="mu sm">No sales in this period.</p>'}</div></div>
+  <div class="cd"><h3>${I('receipt')}Payment methods</h3>${pms.length?pms.map(([n,v])=>bar(esc(n),fm(v),v/pt*100)).join(''):'<p class="mu sm">No sales in this period.</p>'}</div></div>
   ${low.length?`<div class="cd"><h3>${I('box')}Low stock alerts</h3>${low.slice(0,6).map(([k,i])=>`<div class="rw"><b style="flex:1">${esc(i.name)}</b><span class="pill ${i.stock<=0?'er':'wn'}">${i.stock<=0?'Out of stock':i.stock+' left'}</span><button class="btn g sm" onclick="itemForm('${k}')">${I('edit')}</button></div>`).join('')}</div>`:''}`},
 bill(){return`<div class="bg"><div>
   <div class="cd"><h3>${I('users')}Customer</h3><div class="g2"><div class="f"><label>Mobile number</label><div class="ig"><span>+${CC()}</span><input id="cp" type="tel" inputmode="numeric" maxlength="15" placeholder="Phone number" value="${esc(S.c.phone)}" oninput="cin('p')"></div></div><div class="f"><label>Name — type to search existing customers</label><input id="cn" placeholder="Customer name" value="${esc(S.c.name)}" oninput="cin('n')"></div></div><div id="sg"></div><div id="ci"></div></div>
@@ -264,48 +376,56 @@ items(){return`<div class="hd"><div><h2>Inventory</h2><p class="mu">Products and
 cust(){const a=Object.values(S.cust),reg=a.filter(c=>c.visits>=2),due=Object.values(S.led.byC).reduce((s,c)=>s+c.due,0);
   return`<div class="hd"><div><h2>Customers</h2><p class="mu">${a.length} customers · ${fm(due)} outstanding</p></div></div>
   <div class="cd"><h3>${I('gift')}Send an offer to repeat customers (${reg.length})</h3><textarea id="of" rows="3" placeholder="Write your offer message…"></textarea>${TPL.map((t,i)=>`<button class="ch" onclick="$('#of').value=TPL[${i}]">${TPN[i]}</button>`).join('')}
-  ${reg.length?reg.map(c=>`<div class="rw"><div class="ab">${ini(c)}</div><div style="flex:1"><b>${esc(c.name||'+'+c.phone)}</b><div class="mu sm">${c.visits} visits</div></div><button class="btn wa sm" onclick="offer('${c.phone}')">${I('send')}Send</button></div>`).join(''):'<p class="mu sm">Customers with 2+ visits will appear here.</p>'}</div>
+  ${reg.length?reg.map(c=>`<div class="rw"><div class="ab">${ini(c)}</div><div style="flex:1"><b>${esc(c.name||'+'+c.phone)}</b><div class="mu sm">${esc(c.visits)} visits</div></div><button class="btn wa sm" onclick="offer('${esc(c.phone)}')">${I('send')}Send</button></div>`).join(''):'<p class="mu sm">Customers with 2+ visits will appear here.</p>'}</div>
   <div class="cd"><h3>${I('users')}All customers</h3><div class="tb"><input placeholder="Search by name or phone…" value="${esc(S.cq)}" oninput="S.cq=this.value;clist()"><div>${[['all','All'],['due','Pending only']].map(([f,l])=>`<button class="ch ${S.cf===f?'on':''}" onclick="S.cf='${f}';render(false)">${l}</button>`).join('')}</div></div><div id="cl"></div></div>`},
 cd(){const p=S.vc,c=S.cust[p]||{phone:p,name:''},bs=Object.values(S.bills).filter(b=>b.phone===p).sort((a,b)=>a.date-b.date),ps=Object.values(S.pays).filter(x=>x.phone===p),L=S.led.byC[p]||{due:0,billed:0,n:0},paid=r2(L.billed-L.due);
   let bal=0;const ev=[...bs.map(b=>({t:b.date,b})),...ps.map(x=>({t:x.date,x}))].sort((a,b)=>a.t-b.t).map(e=>{bal=r2(bal+(e.b?(e.b.due||0):-e.x.amt));return{...e,bal}}).reverse();
   const it={};bs.forEach(b=>b.items.forEach(i=>{const o=it[i.n]||(it[i.n]={q:0,v:0,u:i.u||''});o.q+=i.q;o.v+=i.p*i.q}));const top=Object.entries(it).sort((a,b)=>b[1].v-a[1].v).slice(0,8),tm=top.length?top[0][1].v:1;
-  return`<div class="hd"><button class="btn g" onclick="go('cust')">← Customers</button><div class="acts"><button class="btn" onclick="newFor('${p}')">${I('plus')}New sale</button>${L.due>0?`<button class="btn g" onclick="payForm('${p}')">Receive payment</button><button class="btn wa" onclick="remind('${p}')">${I('send')}Remind</button>`:''}</div></div>
+  return`<div class="hd"><button class="btn g" onclick="go('cust')">← Customers</button><div class="acts"><button class="btn" onclick="newFor('${esc(p)}')">${I('plus')}New sale</button><button class="btn g" onclick="custEdit('${esc(p)}')">${I('edit')}Edit</button><button class="btn dn" onclick="custDel('${esc(p)}')">${I('trash')}</button>${L.due>0?`<button class="btn g" onclick="payForm('${esc(p)}')">Receive payment</button><button class="btn wa" onclick="remind('${esc(p)}')">${I('send')}Remind</button>`:''}</div></div>
   <div class="cd st" style="margin-bottom:16px"><div class="ab" style="width:54px;height:54px;font-size:20px">${ini(c)}</div><div><b style="font-size:20px">${esc(c.name||'Unnamed customer')}</b><div class="mu">+${esc(p)}${bs.length?' · customer since '+fd(bs[0].date):''}</div></div>${L.due>0?`<span class="pill er" style="margin-left:auto;font-size:13px">Pending ${fm(L.due)}</span>`:'<span class="pill ok" style="margin-left:auto;font-size:13px">All clear</span>'}</div>
   <div class="sg">${[['Total billed',L.billed,1,'chart'],['Total paid',paid,1,'check'],['Pending',L.due,1,'file'],['Visits',L.n,0,'users']].map(([l,v,m,ic])=>`<div class="cd st"><div class="ab">${I(ic)}</div><div><small>${l}</small><b data-n="${v}" data-m="${m}">0</b></div></div>`).join('')}</div>
-  <div class="cd"><h3>${I('receipt')}Transaction history</h3>${ev.length?ev.map(e=>e.b?`<div class="rw"><div class="ab">${I('receipt')}</div><div style="flex:1;min-width:180px"><b>${esc(e.b.no)} · ${fm(e.b.total)}</b><div class="mu sm">${ft(e.b.date)} · ${esc(e.b.pay||'Cash')} · paid at sale ${fm(e.b.paid==null?e.b.total:e.b.paid)}${e.b.due>0?' · added to pending '+fm(e.b.due):''}</div><div class="sm" style="margin-top:4px">${e.b.items.map(i=>esc(i.n)+' ×'+i.q+' @ '+fm(i.p)).join(', ')}</div></div><div style="text-align:right"><span class="pill ${bdue(e.b)>0?'er':'ok'}">${bdue(e.b)>0?'Due '+fm(bdue(e.b)):'Settled'}</span><div class="mu sm">Balance ${fm(e.bal)}</div></div><button class="btn g sm" title="Download PDF" onclick="pdfOf('${e.b.id}')">${I('dl')}</button></div>`:`<div class="rw"><div class="ab" style="background:var(--ok);color:#fff">${I('check')}</div><div style="flex:1"><b style="color:var(--ok)">Payment received ${fm(e.x.amt)}</b><div class="mu sm">${ft(e.x.date)} · ${esc(e.x.method||'Cash')}</div></div><div class="mu sm">Balance ${fm(e.bal)}</div></div>`).join(''):empty('receipt','No transactions yet','Invoices and payments for this customer will appear here')}</div>
+  <div class="cd"><h3>${I('receipt')}Transaction history</h3>${ev.length?ev.map(e=>e.b?`<div class="row"><div class="ab">${I('receipt')}</div><div class="inf"><b>${esc(e.b.no)} · ${fm(e.b.total)}</b><div class="mu sm">${ft(e.b.date)} · ${esc(e.b.pay||'Cash')} · paid at sale ${fm(e.b.paid==null?e.b.total:e.b.paid)}${e.b.due>0?' · added to pending '+fm(e.b.due):''}</div><div class="sm items">${e.b.items.map(i=>esc(i.n)+' ×'+esc(i.q)+' @ '+fm(i.p)).join(', ')}</div></div><div class="amt"><span class="pill ${bdue(e.b)>0?'er':'ok'}">${bdue(e.b)>0?'Due '+fm(bdue(e.b)):'Settled'}</span><span class="mu sm">Balance ${fm(e.bal)}</span></div><div class="ac"><button class="btn g sm ic" title="Download PDF" onclick="pdfOf('${esc(e.b.id)}')">${I('dl')}</button><button class="btn g sm ic" title="Edit" onclick="billEdit('${esc(e.b.id)}')">${I('edit')}</button><button class="btn dn sm ic" title="Delete" onclick="billDel('${esc(e.b.id)}')">${I('trash')}</button></div></div>`:`<div class="row"><div class="ab ok">${I('check')}</div><div class="inf"><b style="color:var(--ok)">Payment received ${fm(e.x.amt)}</b><div class="mu sm">${ft(e.x.date)} · ${esc(e.x.method||'Cash')}</div></div><div class="amt"><span class="mu sm">Balance ${fm(e.bal)}</span></div><div class="ac"><button class="btn g sm ic" title="Edit" onclick="payEdit('${esc(e.x.id)}')">${I('edit')}</button><button class="btn dn sm ic" title="Delete" onclick="payDel('${esc(e.x.id)}')">${I('trash')}</button></div></div>`).join(''):empty('receipt','No transactions yet','Invoices and payments for this customer will appear here')}</div>
   <div class="cd"><h3>${I('box')}What this customer buys</h3>${top.length?top.map(([n,o])=>barRow(esc(n)+' <span class="mu sm">× '+o.q+' '+esc(o.u)+'</span>',fm(o.v),o.v/tm*100)).join(''):'<p class="mu sm">No purchases yet.</p>'}</div>`},
 shop(){const p=S.p;S.col=S.col||p.color||'#4f46e5';S.logo=p.logo||'';
   return`${p.name?'':`<div class="cd" style="background:var(--gr);color:#fff;border:0"><b>Welcome! Complete your business profile to start invoicing.</b></div>`}
   <div class="hd"><div><h2>Settings</h2><p class="mu">Customize your business profile, invoices and branding</p></div><button class="btn" onclick="saveShop()">${I('check')}Save changes</button></div>
   <div class="g2" style="align-items:start"><div>
   <div class="cd"><h3>${I('store')}Business profile</h3>${sel('bt','Business type',Object.entries(BT),p.type||'general')}${fld('sn2','Business name *',p.name,'text','e.g. Sharma General Store')}<div class="g2">${fld('sp','Phone',p.phone,'tel')}${fld('se','Email',p.email,'email')}</div>${fld('sa','Address',p.addr)}${fld('stx','Tax ID (GSTIN / VAT / EIN)',p.taxId)}</div>
-  <div class="cd"><h3>${I('gift')}Branding</h3><div class="f"><label>Accent colour</label><div class="sws">${COL.map(c=>`<div class="swc ${c===S.col?'on':''}" data-c="${c}" style="background:${c}" onclick="setCol('${c}')"></div>`).join('')}<input type="color" value="${S.col}" style="width:44px;height:34px;padding:2px" oninput="setCol(this.value)"></div></div>
-  <div class="f"><label>Logo (shown on invoices)</label><div class="row2" style="grid-template-columns:auto 1fr;align-items:center"><img id="lg" class="lg" ${S.logo?`src="${S.logo}"`:'style="visibility:hidden"'}><input type="file" accept="image/*" onchange="logo(this)"></div></div></div></div><div>
-  <div class="cd"><h3>${I('receipt')}Invoice &amp; tax</h3><div class="g2">${sel('scur','Currency',Object.keys(CUR).map(c=>[c,c]),p.cur||'INR')}${fld('scc','Phone country code',p.cc||'91')}${sel('ston','Tax / VAT',[['0','Disabled'],['1','Enabled']],p.taxOn?'1':'0')}${fld('stn','Tax name',p.taxName||'GST')}${fld('str','Default tax rate %',p.taxRate??0,'number')}${fld('spx','Invoice prefix',p.prefix??'INV-')}${fld('snx','Next invoice number',p.next||1,'number')}${fld('su','UPI ID / payment details',p.upi)}</div>
+  <div class="cd"><h3>${I('gift')}Branding</h3><div class="f"><label>Accent colour</label><div class="sws">${COL.map(c=>`<div class="swc ${c===S.col?'on':''}" data-c="${c}" style="background:${c}" onclick="setCol('${c}')"></div>`).join('')}<input type="color" value="${esc(S.col)}" style="width:44px;height:34px;padding:2px" oninput="setCol(this.value)"></div></div>
+  <div class="f"><label>Logo (shown on invoices)</label><div class="row2" style="grid-template-columns:auto 1fr;align-items:center"><img id="lg" class="lg" ${S.logo?`src="${esc(S.logo)}"`:'style="visibility:hidden"'}><input type="file" accept="image/*" onchange="logo(this)"></div></div></div></div><div>
+  <div class="cd"><h3>${I('receipt')}Invoice &amp; tax</h3><div class="g2">${sel('scur','Currency',Object.keys(CUR).map(c=>[c,c]),p.cur||'INR')}${fld('scc','Phone country code',p.cc||'91')}${sel('ston','Tax / VAT',[['0','Disabled'],['1','Enabled']],p.taxOn?'1':'0')}${fld('stn','Tax name',p.taxName||'GST')}${fld('str','Default tax rate %',p.taxRate??0,'number')}${fld('spx','Invoice prefix',p.prefix??'INV-')}${fld('snx','Next invoice number (can only go up)',p.next||1,'number')}${fld('su','UPI ID / payment details',p.upi)}</div>
   <div class="f"><label>Invoice footer / terms</label><textarea id="sno" rows="3" placeholder="e.g. Goods once sold will not be taken back.">${esc(p.notes)}</textarea></div></div>
   <div class="cd"><h3>${I('dl')}Sync, backup &amp; restore</h3><div id="syc"></div></div></div></div>`}
 };
 
 /* ---------- SETTINGS ---------- */
-function setCol(c){S.col=c;accent(c);document.querySelectorAll('.swc').forEach(e=>e.classList.toggle('on',e.dataset.c===c))}
+function setCol(c){if(!okCol(c))return;S.col=c;accent(c);document.querySelectorAll('.swc').forEach(e=>e.classList.toggle('on',e.dataset.c===c))}
 function logo(i){const f=i.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const s=Math.min(1,200/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*s;c.height=im.height*s;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(im,0,0,c.width,c.height);S.logo=c.toDataURL('image/jpeg',.85);const g=$('#lg');g.src=S.logo;g.style.visibility='visible'};im.src=r.result};r.readAsDataURL(f)}
 function saveShop(){const name=$('#sn2').value.trim();if(!name)return toast('Business name is required','er');
   const g=id=>$('#'+id).value.trim(),first=!S.p.name;
-  const p={type:g('bt'),name,phone:g('sp'),email:g('se'),addr:g('sa'),taxId:g('stx'),cur:g('scur'),cc:g('scc').replace(/\D/g,'')||'91',taxOn:g('ston')==='1',taxName:g('stn')||'Tax',taxRate:Math.min(100,Math.max(0,+g('str')||0)),prefix:g('spx').replace(/[^A-Za-z0-9\-_]/g,''),next:Math.max(1,parseInt(g('snx'))||1),upi:g('su'),notes:$('#sno').value.trim(),color:S.col,logo:S.logo||''};
-  S.ref.child('profile').set(p).then(()=>{toast('Settings saved');if(first)go('bill')},e=>toast(e.message,'er'))}
+  const nx=Math.max(1,parseInt(g('snx'))||1);
+  const p={type:g('bt'),name,phone:g('sp'),email:g('se'),addr:g('sa'),taxId:g('stx'),cur:g('scur'),cc:g('scc').replace(/\D/g,'')||'91',taxOn:g('ston')==='1',taxName:g('stn')||'Tax',taxRate:Math.min(100,Math.max(0,+g('str')||0)),prefix:g('spx').replace(/[^A-Za-z0-9\-_]/g,''),upi:g('su'),notes:$('#sno').value.trim(),color:okCol(S.col)?S.col:'#4f46e5',logo:okLogo(S.logo)?S.logo:''};
+  // FIX: never overwrite the live invoice counter with the stale value loaded in the form; it may only move forward
+  if(nx>(+S.p.next||1))p.next=nx;
+  S.ref.child('profile').update(p).then(()=>{toast('Settings saved');if(first)go('bill')},e=>toast(e.message,'er'))}
 function dl(n,t,ty){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:ty}));a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),999)}
-function exportCSV(){const q=v=>'"'+String(v==null?'':v).replace(/"/g,'""')+'"',rows=[['Invoice','Date','Customer','Phone','Subtotal','Discount','Tax','Total','Paid','Due','Payment','Items']];
+function exportCSV(){const q=v=>{v=String(v==null?'':v);if(/^[=+\-@\t\r]/.test(v))v="'"+v;return'"'+v.replace(/"/g,'""')+'"'},rows=[['Invoice','Date','Customer','Phone','Subtotal','Discount','Tax','Total','Paid','Due','Payment','Items']];
   Object.values(S.bills).sort((a,b)=>a.date-b.date).forEach(b=>rows.push([b.no,new Date(b.date).toISOString().slice(0,10),b.cname,b.phone,b.sub,b.discount||0,b.tax||0,b.total,r2(b.total-bdue(b)),bdue(b),b.pay||'Cash',b.items.map(i=>i.n+' x'+i.q).join('; ')]));
   dl('invoices.csv',rows.map(r=>r.map(q).join(',')).join('\n'),'text/csv')}
 /* ---------- BACKUP & RESTORE ---------- */
 const DATA_KEYS=['profile','items','bills','customers','payments'];
+const PKEYS=['type','name','phone','email','addr','taxId','cur','cc','taxOn','taxName','taxRate','prefix','next','upi','notes','color','logo'];
+const PSTR=['type','name','phone','email','addr','taxId','cur','cc','taxName','prefix','upi','notes'];
 const ld=()=>new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);
 const cnt=o=>({bills:Object.keys(o.bills||{}).length,items:Object.keys(o.items||{}).length,customers:Object.keys(o.customers||{}).length,payments:Object.keys(o.payments||{}).length});
+// fingerprint: record counts + money totals; proves a restore reproduced the backup exactly
+const fp=o=>{const b=Object.values(o.bills||{}),p=Object.values(o.payments||{});
+  return{n:b.length,pn:p.length,total:r2(b.reduce((a,x)=>a+x.total,0)),due:r2(b.reduce((a,x)=>a+(x.due||0),0)),paid:r2(p.reduce((a,x)=>a+x.amt,0))}};
 function snapData(){const o={profile:{...S.p},items:S.items,bills:{},customers:S.cust,payments:{}};
   Object.entries(S.bills).forEach(([k,b])=>{const{id,...r}=b;o.bills[k]=r});
   Object.entries(S.pays).forEach(([k,p])=>{const{id,...r}=p;o.payments[k]=r});
   return JSON.parse(JSON.stringify(o))}
-function backup(){const d=snapData(),f={app:'ebilling',v:2,created:new Date().toISOString(),counts:cnt(d),...d};
+function backup(){const d=snapData(),f={app:'ebilling',v:2,created:new Date().toISOString(),counts:cnt(d),fp:fp(d),...d};
   dl('ebilling-backup-'+ld()+'.json',JSON.stringify(f,null,2),'application/json');
   try{localStorage.setItem('lfb',Date.now())}catch(e){}toast('Backup downloaded — keep a copy in Drive / email')}
 function bkWarn(){let l=0;try{l=+localStorage.getItem('lfb')||0}catch(e){}
@@ -323,30 +443,55 @@ async function autoBackup(){
       for(const b of all.filter(x=>x.kind==='pre').slice(3))await IDB.del('backups',b.id)}
   }catch(e){console.warn('auto-backup unavailable',e)}
   renderSyncCard()}
-function verifyBackup(o){const er=[],wn=[],num=v=>typeof v==='number'&&isFinite(v);
+function verifyBackup(o){const er=[],wn=[],num=v=>typeof v==='number'&&isFinite(v),str=v=>typeof v==='string',
+  KY=/^[-\w]{1,64}$/,PH=/^\d{7,15}$/,NO=/^[A-Za-z0-9\-_]{1,40}$/;
   if(!o||typeof o!=='object'||Array.isArray(o))return{er:['Not a valid E-Billing backup file'],wn,c:{},bad:1};
   if(!DATA_KEYS.some(k=>o[k]&&typeof o[k]==='object'))er.push('No data found in this file');
-  Object.entries(o.bills||{}).forEach(([k,b])=>{
-    if(!b||!num(b.total)||b.total<0||!num(b.date)||!b.phone||!b.no)er.push('Invoice '+((b&&b.no)||k)+' is malformed');
+  Object.entries(o.bills||{}).forEach(([k,b])=>{const nm='Invoice '+((b&&str(b.no)&&b.no.slice(0,20))||k.slice(0,20));
+    if(!KY.test(k)||!b||!num(b.total)||b.total<0||b.total>MAXAMT||!num(b.date)||!str(b.phone)||!PH.test(b.phone)||!str(b.no)||!NO.test(b.no)
+      ||!Array.isArray(b.items)||!b.items.length||b.items.some(i=>!i||!str(i.n)||!num(i.p)||!num(i.q)||i.p<0||i.q<=0)
+      ||(b.paid!=null&&!num(b.paid))||(b.due!=null&&!num(b.due)))er.push(nm+' is malformed');
     else if(num(b.paid)&&num(b.due)&&Math.abs(b.paid+b.due-b.total)>.02)wn.push('Invoice '+b.no+': paid + due does not match total')});
-  Object.entries(o.payments||{}).forEach(([k,p])=>{if(!p||!num(p.amt)||p.amt<=0||!p.phone)er.push('Payment '+k+' is malformed')});
-  Object.entries(o.items||{}).forEach(([k,i])=>{if(!i||!i.name||!num(i.price))er.push('Item '+k+' is malformed')});
+  Object.entries(o.payments||{}).forEach(([k,p])=>{if(!KY.test(k)||!p||!num(p.amt)||p.amt<=0||p.amt>MAXAMT||!num(p.date)||!str(p.phone)||!PH.test(p.phone))er.push('Payment '+k.slice(0,20)+' is malformed')});
+  Object.entries(o.items||{}).forEach(([k,i])=>{
+    if(!KY.test(k)||!i||!str(i.name)||!i.name||!num(i.price)||i.price<0||i.price>MAXP||(i.tax!=null&&(!num(i.tax)||i.tax<0||i.tax>100))
+      ||(i.stock!=null&&(!num(i.stock)||i.stock<0))||(i.min!=null&&!num(i.min))||(i.unit!=null&&!str(i.unit))||(i.cat!=null&&!str(i.cat)))er.push('Item '+k.slice(0,20)+' is malformed')});
+  Object.entries(o.customers||{}).forEach(([k,c])=>{
+    if(!PH.test(k)||!c||typeof c!=='object'||(c.phone!=null&&String(c.phone)!==k)||(c.name!=null&&!str(c.name))||['visits','spent','last','due'].some(f=>c[f]!=null&&!num(c[f])))er.push('Customer '+k.slice(0,20)+' is malformed')});
+  const pr=o.profile;
+  if(pr!=null){
+    if(typeof pr!=='object'||Array.isArray(pr))er.push('Profile is malformed');
+    else{
+      if(pr.logo&&!okLogo(pr.logo))er.push('Profile logo is not a valid image');
+      if(pr.color&&!okCol(pr.color))er.push('Profile colour is invalid');
+      if(pr.cur&&!CUR[pr.cur])er.push('Profile currency is invalid');
+      if(pr.prefix!=null&&(!str(pr.prefix)||!/^[A-Za-z0-9\-_]*$/.test(pr.prefix)))er.push('Profile invoice prefix is invalid');
+      ['next','taxRate'].forEach(f=>{if(pr[f]!=null&&!num(pr[f]))er.push('Profile '+f+' is not a number')});
+      PSTR.forEach(f=>{if(pr[f]!=null&&!str(pr[f]))er.push('Profile '+f+' is malformed')})}}
+  if(!er.length&&o.fp&&JSON.stringify(o.fp)!==JSON.stringify(fp(o)))er.push('File contents do not match its checksum — the file is damaged or was edited');
   return{er:er.slice(0,8),wn:wn.slice(0,5),c:cnt(o),bad:er.length}}
-function planRestore(o){const up={},add={bills:0,items:0,customers:0,payments:0},nb={},strip=v=>{const{id,...r}=v;return r};
-  Object.entries(o.bills||{}).forEach(([k,b])=>{if(b&&!S.bills[k]){up['bills/'+k]=strip(b);nb[k]=b;add.bills++}});
-  Object.entries(o.payments||{}).forEach(([k,p])=>{if(p&&!S.pays[k]){up['payments/'+k]=strip(p);add.payments++}});
+const cleanBill=b=>{const{id,...r}=b;if(r.paid==null){r.paid=r.total;r.due=0}if(r.due==null)r.due=r2(r.total-r.paid);return r};
+function planRestore(o){const up={},add={bills:0,items:0,customers:0,payments:0},nb={},np={},used=new Set(Object.values(S.bills).map(b=>b.no));
+  Object.entries(o.bills||{}).forEach(([k,b])=>{if(b&&!S.bills[k]){const c=cleanBill(b);up['bills/'+k]=c;nb[k]={...c,id:k};
+    if(!used.has(c.no)){up['invNos/'+c.no]=k;used.add(c.no)} // register number index (skipped if a legacy duplicate exists)
+    add.bills++}});
+  Object.entries(o.payments||{}).forEach(([k,p])=>{if(p&&!S.pays[k]){const{id,...r}=p;up['payments/'+k]=r;np[k]={...r,id:k};add.payments++}});
   Object.entries(o.items||{}).forEach(([k,i])=>{if(i&&i.name&&!S.items[k]){up['items/'+k]=i;add.items++}});
-  Object.entries(o.customers||{}).forEach(([k,c])=>{if(c&&!S.cust[k]){up['customers/'+k]=c;add.customers++}});
-  const all=Object.values({...S.bills,...nb}),ph={};Object.values(nb).forEach(b=>ph[b.phone]=1);
-  Object.keys(ph).forEach(p=>{const bs=all.filter(b=>b.phone===p),cu=S.cust[p],bk=(o.customers||{})[p]||{},nm=bk.name||(bs.find(b=>b.cname)||{}).cname,k='customers/'+p+'/';
-    delete up['customers/'+p]; // write fields individually so paths never overlap
+  Object.entries(o.customers||{}).forEach(([k,c])=>{if(c&&!S.cust[k])add.customers++});
+  const B=Object.values({...S.bills,...nb}),P=Object.values({...S.pays,...np}),ph=new Set();
+  Object.values(nb).forEach(b=>ph.add(b.phone));Object.values(np).forEach(p=>ph.add(p.phone));
+  Object.keys(o.customers||{}).forEach(k=>{if(!S.cust[k])ph.add(k)});
+  ph.forEach(p=>{const bs=B.filter(b=>b.phone===p),cu=S.cust[p],bk=(o.customers||{})[p]||{},nm=bk.name||(bs.find(b=>b.cname)||{}).cname,k='customers/'+p+'/';
     up[k+'phone']=p;if(!(cu&&cu.name)&&nm)up[k+'name']=nm;
-    up[k+'visits']=bs.length;up[k+'spent']=r2(bs.reduce((a,b)=>a+b.total,0));up[k+'last']=Math.max(...bs.map(b=>b.date))});
+    if(bs.length){up[k+'visits']=bs.length;up[k+'spent']=r2(bs.reduce((a,b)=>a+b.total,0));up[k+'last']=Math.max(...bs.map(b=>b.date))}
+    else if(!cu){up[k+'visits']=bk.visits||0;up[k+'spent']=bk.spent||0;up[k+'last']=bk.last||0}
+    const owed=bs.reduce((a,b)=>a+(b.due||0),0)-P.filter(x=>x.phone===p).reduce((a,x)=>a+x.amt,0);
+    up[k+'due']=Math.max(0,r2(owed))}); // customer due recomputed from merged bills + payments
   const bp=o.profile||{};let pr=0;
-  if(!S.p.name&&bp.name){Object.entries(bp).forEach(([k,v])=>{if(v!==''&&v!=null)up['profile/'+k]=v});pr=1}
+  if(!S.p.name&&bp.name){PKEYS.forEach(k=>{const v=bp[k];if(v!==''&&v!=null)up['profile/'+k]=k==='taxOn'?!!v:v});pr=1}
   else if((+bp.next||0)>(+S.p.next||1)){up['profile/next']=Math.floor(+bp.next);pr=1}
   return{up,add,n:add.bills+add.payments+add.items+add.customers+pr}}
-function restoreOpen(o,label){const v=verifyBackup(o),pl=v.bad&&!o?{add:{},n:0}:planRestore(o||{}),L=[['Invoices','bills'],['Payments','payments'],['Customers','customers'],['Items','items']];S.rs=o;
+function restoreOpen(o,label){const v=verifyBackup(o),pl=v.bad?{add:{},n:0}:planRestore(o),L=[['Invoices','bills'],['Payments','payments'],['Customers','customers'],['Items','items']];S.rs=o;
   modal(`<h3 style="font-size:18px;margin-bottom:4px">Restore backup</h3><p class="mu" style="margin-bottom:14px">${esc(label)}</p>
   ${L.map(([n,k])=>`<div class="kv"><span>${n} in file</span><b>${v.c[k]||0} <span class="mu sm">(${pl.add[k]||0} to add)</span></b></div>`).join('')}
   ${v.er.length?`<div class="cd" style="background:var(--erl);color:var(--er);margin-top:12px"><b>Verification failed — restore blocked</b>${v.er.map(x=>`<div class="sm">${esc(x)}</div>`).join('')}</div>`:'<p class="sm" style="color:var(--ok);margin-top:10px">✓ File verified</p>'}
@@ -355,32 +500,35 @@ function restoreOpen(o,label){const v=verifyBackup(o),pl=v.bad&&!o?{add:{},n:0}:
   <div class="g2"><button class="btn g b" onclick="closeModal()">Cancel</button><button class="btn b" id="rsb" ${v.bad||!pl.n?'disabled':''} onclick="restoreGo()">Restore ${pl.n||0} records</button></div>`,1)}
 async function restoreGo(){const o=S.rs;if(!o||verifyBackup(o).bad)return toast('Backup failed verification','er');
   const pl=planRestore(o);if(!pl.n)return toast('Nothing to restore — all records already exist');
+  const wasEmpty=!Object.keys(S.bills).length&&!Object.keys(S.pays).length;
   const b=$('#rsb');b&&b.classList.add('load');
   try{await snapshot(true);
     const ks=Object.keys(pl.up);
     for(let i=0;i<ks.length;i+=400){const ch={};ks.slice(i,i+400).forEach(k=>ch[k]=pl.up[k]);await tmo(S.ref.update(ch),30000)}
     await new Promise(r=>setTimeout(r,800));
     const miss=ks.filter(k=>/^bills\/[^/]+$/.test(k)&&!S.bills[k.slice(6)]).length;
-    closeModal();toast(miss?miss+' invoices not confirmed yet — they will appear after sync':'Restore complete and verified: '+pl.n+' records added')
+    closeModal();
+    if(wasEmpty&&o.fp&&JSON.stringify(fp(snapData()))!==JSON.stringify(o.fp))return toast('Verification mismatch: restored data does not match the backup file','er');
+    toast(miss?miss+' invoices not confirmed yet — they will appear after sync':'Restore complete and verified: '+pl.n+' records added')
   }catch(e){b&&b.classList.remove('load');toast(e.code==='slow'?'Network is slow — run the restore again later to confirm (it is safe to repeat)':'Restore failed: '+e.message,'er')}}
 function restoreFile(inp){const f=inp.files[0];inp.value='';if(!f)return;if(f.size>50e6)return toast('File is too large','er');
   const r=new FileReader();r.onload=()=>{let o;try{o=JSON.parse(r.result)}catch(e){return toast('This file is not valid JSON','er')}restoreOpen(o,f.name)};r.readAsText(f)}
 async function restoreLocal(id){try{const b=(await IDB.all('backups')).find(x=>x.id===id);if(b)restoreOpen(b.data,(b.kind==='pre'?'Safety copy · ':'Auto-backup · ')+ft(b.ts))}catch(e){toast('Could not read backup','er')}}
-async function dlLocal(id){try{const b=(await IDB.all('backups')).find(x=>x.id===id);if(b)dl('ebilling-backup-'+b.day+'.json',JSON.stringify({app:'ebilling',v:2,created:new Date(b.ts).toISOString(),counts:b.counts,...b.data},null,2),'application/json')}catch(e){}}
+async function dlLocal(id){try{const b=(await IDB.all('backups')).find(x=>x.id===id);if(b)dl('ebilling-backup-'+b.day+'.json',JSON.stringify({app:'ebilling',v:2,created:new Date(b.ts).toISOString(),counts:b.counts,fp:fp(b.data),...b.data},null,2),'application/json')}catch(e){}}
 async function renderSyncCard(){const c=$('#syc');if(!c)return;
   let bs=[],lf=0;try{bs=(await IDB.all('backups')).filter(b=>b.uid===S.uid).sort((a,b)=>b.ts-a.ts)}catch(e){}
   try{lf=+localStorage.getItem('lfb')||0}catch(e){}
   const f=S.failed||[];
   c.innerHTML=`<div class="rw" style="padding-top:0"><div style="flex:1"><b>${S.online?'Online':'Offline'}</b><div class="mu sm">${S.pend?S.pend+' record(s) waiting to sync':'Everything is synced'}</div></div>${S.pend?'<button class="btn g sm" onclick="syncOut()">Sync now</button>':''}</div>
-  ${f.map(e=>`<div class="rw"><div style="flex:1;min-width:150px"><b style="color:var(--er)">${esc(e.t==='pay'?'Payment '+fm(e.pay.amt):e.bill.no+' · '+fm(e.bill.total))}</b><div class="mu sm">${esc(e.err||'Failed to sync')}</div></div><button class="btn g sm" onclick="retryOut('${e.id}')">Retry</button><button class="btn dn sm" onclick="dropOut('${e.id}')">Discard</button></div>`).join('')}
+  ${f.map(e=>`<div class="rw"><div style="flex:1;min-width:150px"><b style="color:var(--er)">${esc(e.t==='pay'?'Payment '+fm(e.pay.amt):e.bill.no+' · '+fm(e.bill.total))}</b><div class="mu sm">${esc(e.err||'Failed to sync')}</div><div class="mu sm">The server rejected this record (e.g. stock ran out on another device, or a duplicate). If the customer already received it, fix stock and press Retry.</div></div><button class="btn g sm" onclick="retryOut('${esc(e.id)}')">Retry</button><button class="btn dn sm" onclick="dropOut('${esc(e.id)}')">Discard</button></div>`).join('')}
   <div class="rw"><div style="flex:1"><b>File backup</b><div class="mu sm">${lf?'Last downloaded '+ago(lf):'Never downloaded'}</div></div><button class="btn g sm" onclick="backup()">${I('dl')}Download</button><button class="btn g sm" onclick="exportCSV()">CSV</button></div>
   <div class="rw"><div style="flex:1"><b>Restore from file</b><div class="mu sm">Verified first · only adds missing records</div></div><label class="btn g sm" style="cursor:pointer">Choose file<input type="file" accept=".json,application/json" hidden onchange="restoreFile(this)"></label></div>
   <div class="mu sm" style="margin:10px 0 2px"><b>Automatic daily backups on this device</b> (last 7)</div>
-  ${bs.length?bs.map(b=>`<div class="rw"><div style="flex:1"><b>${b.kind==='pre'?'Before restore · '+ft(b.ts):fd(b.ts)}</b><div class="mu sm">${b.counts.bills} invoices · ${b.counts.customers} customers · ${b.counts.items} items</div></div><button class="btn g sm" onclick="restoreLocal('${b.id}')">Restore</button><button class="btn g sm" title="Download" onclick="dlLocal('${b.id}')">${I('dl')}</button></div>`).join(''):'<p class="mu sm">No automatic backup yet — one is created each day the app is opened.</p>'}`}
+  ${bs.length?bs.map(b=>`<div class="rw"><div style="flex:1"><b>${b.kind==='pre'?'Before restore · '+ft(b.ts):fd(b.ts)}</b><div class="mu sm">${b.counts.bills} invoices · ${b.counts.customers} customers · ${b.counts.items} items</div></div><button class="btn g sm" onclick="restoreLocal('${esc(b.id)}')">Restore</button><button class="btn g sm" title="Download" onclick="dlLocal('${esc(b.id)}')">${I('dl')}</button></div>`).join(''):'<p class="mu sm">No automatic backup yet — one is created each day the app is opened.</p>'}`}
 
 /* ---------- INVENTORY ---------- */
 function itlist(){const q=S.iq.toLowerCase(),e=Object.entries(S.items).filter(([k,i])=>(i.name+(i.cat||'')).toLowerCase().includes(q));
-  $('#itl').innerHTML=e.length?e.map(([k,i])=>{const st=typeof i.stock==='number',lo=st&&i.stock<=(i.min??5);return`<div class="rw"><div class="ab">${esc(i.name[0].toUpperCase())}</div><div style="flex:1;min-width:0"><b>${esc(i.name)}</b><div class="mu sm">${fm(i.price)} / ${esc(i.unit||'pc')}${S.p.taxOn&&i.tax?` · ${i.tax}% ${esc(S.p.taxName||'Tax')}`:''}${i.cat?' · '+esc(i.cat):''}</div></div>${st?`<span class="pill ${i.stock<=0?'er':lo?'wn':'ok'}">${i.stock<=0?'Out of stock':i.stock+' in stock'}</span>`:''}<button class="btn g sm" onclick="itemForm('${k}')">${I('edit')}</button><button class="btn dn sm" onclick="delItem('${k}')">${I('trash')}</button></div>`}).join(''):empty('box','No items yet','Add your first item or start from a '+esc(BT[S.p.type||'general'])+' template.')+`<div style="text-align:center"><button class="btn g" onclick="seed()">Load sample items</button></div>`}
+  $('#itl').innerHTML=e.length?e.map(([k,i])=>{const st=typeof i.stock==='number',lo=st&&i.stock<=(i.min??5);return`<div class="row r2"><div class="ab">${esc(i.name[0].toUpperCase())}</div><div class="inf"><b>${esc(i.name)}</b><div class="mu sm">${fm(i.price)} / ${esc(i.unit||'pc')}${S.p.taxOn&&i.tax?` · ${esc(i.tax)}% ${esc(S.p.taxName||'Tax')}`:''}${i.cat?' · '+esc(i.cat):''}</div>${st?`<span class="pill mt ${i.stock<=0?'er':lo?'wn':'ok'}">${i.stock<=0?'Out of stock':i.stock+' in stock'}</span>`:''}</div><div class="ac"><button class="btn g sm ic" onclick="itemForm('${k}')">${I('edit')}</button><button class="btn dn sm ic" onclick="delItem('${k}')">${I('trash')}</button></div></div>`}).join(''):empty('box','No items yet','Add your first item or start from a '+esc(BT[S.p.type||'general'])+' template.')+`<div style="text-align:center"><button class="btn g" onclick="seed()">Load sample items</button></div>`}
 function itemForm(k){const i=S.items[k]||{};modal(`<h3 style="margin-bottom:16px;font-size:18px">${k?'Edit item':'New item'}</h3>${fld('fn','Name *',i.name,'text','e.g. Basmati Rice 1kg')}
   <div class="g2">${fld('fp','Price *',i.price,'number')}${sel('fu','Unit',UN.map(u=>[u,u]),i.unit||'pc')}${fld('ft',esc(S.p.taxName||'Tax')+' %',i.tax??S.p.taxRate??0,'number')}${fld('fs','Stock (blank = not tracked)',i.stock,'number')}${fld('fc','Category',i.cat)}${fld('fa','Low-stock alert at',i.min??5,'number')}</div>
   <div class="g2"><button class="btn g b" onclick="closeModal()">Cancel</button><button class="btn b" onclick="saveItem('${k||''}')">Save</button></div>`,1)}
@@ -394,20 +542,29 @@ function seed(){(PRE[S.p.type||'general']||PRE.general).forEach(([name,price,uni
 const MAXP=1e7,MAXQ=99999,MAXAMT=1e9;
 const nn=(v,max)=>{v=parseFloat(v);return isFinite(v)?Math.min(Math.max(v,0),max):0};
 function calc(){const sub=r2(S.cart.reduce((a,c)=>a+c.p*c.q,0)),dv=nn(S.disc,S.dt==='pct'?100:sub),d=r2(Math.min(S.dt==='pct'?sub*dv/100:dv,sub)),f=sub?1-d/sub:1,tax=r2(S.p.taxOn?S.cart.reduce((a,c)=>a+c.p*c.q*(c.t||0)/100,0)*f:0);return{sub,d,tax,total:r2(sub-d+tax)}}
+/* stock available to sell = server stock minus quantities still waiting in the offline outbox */
+const avail=k=>{const it=S.items[k];return it&&typeof it.stock==='number'?r2(it.stock-(S.pq[k]||0)):null};
+function stockErr(){const need={};S.cart.forEach(c=>{if(c.k)need[c.k]=(need[c.k]||0)+c.q});
+  for(const k in need){const av=avail(k);if(av!==null&&need[k]>av)return S.items[k].name+': only '+Math.max(0,av)+' available'}return''}
 function tiles(){const q=S.q.toLowerCase(),e=Object.entries(S.items).filter(([k,i])=>i.name.toLowerCase().includes(q)).slice(0,60);
-  $('#tl').innerHTML=e.length?e.map(([k,i])=>`<button class="t" onclick="addKey('${k}')"><b>${esc(i.name)}</b><small>${fm(i.price)}</small>${typeof i.stock==='number'?`<div class="mu sm">${i.stock} left</div>`:''}</button>`).join(''):`<div class="mu sm" style="grid-column:1/-1">No items yet — add them in Inventory, or enter a custom item below.</div>`}
+  $('#tl').innerHTML=e.length?e.map(([k,i])=>`<button class="t" onclick="addKey('${k}')"><b>${esc(i.name)}</b><small>${fm(i.price)}</small>${typeof i.stock==='number'?`<div class="mu sm">${Math.max(0,avail(k))} left</div>`:''}</button>`).join(''):`<div class="mu sm" style="grid-column:1/-1">No items yet — add them in Inventory, or enter a custom item below.</div>`}
 function cin(w){S.c.phone=$('#cp').value.replace(/\D/g,'');S.c.name=$('#cn').value;const k=S.cust[S.c.phone];if(w==='p'&&S.c.phone.length>=7&&k&&!S.c.name){S.c.name=k.name||'';$('#cn').value=S.c.name}sugg(w);cinfo()}
 function sugg(w){const g=$('#sg');if(!g)return;const q=(w==='p'?S.c.phone:S.c.name).toLowerCase(),m=q?Object.values(S.cust).filter(c=>c.phone!==S.c.phone&&(((c.name||'').toLowerCase().includes(q)&&w!=='p')||c.phone.includes(q))).slice(0,5):[];
-  g.innerHTML=m.map(c=>`<div class="rw sgi" onclick="pickC('${c.phone}')"><div class="ab">${ini(c)}</div><div style="flex:1"><b>${esc(c.name||'—')}</b><div class="mu sm">+${esc(c.phone)}</div></div>${dueOf(c.phone)>0?`<span class="pill er">Due ${fm(dueOf(c.phone))}</span>`:'<span class="pill ok">Clear</span>'}</div>`).join('')}
+  g.innerHTML=m.map(c=>`<div class="rw sgi" onclick="pickC('${esc(c.phone)}')"><div class="ab">${ini(c)}</div><div style="flex:1"><b>${esc(c.name||'—')}</b><div class="mu sm">+${esc(c.phone)}</div></div>${dueOf(c.phone)>0?`<span class="pill er">Due ${fm(dueOf(c.phone))}</span>`:'<span class="pill ok">Clear</span>'}</div>`).join('')}
 function pickC(p){const c=S.cust[p]||{};S.c={phone:p,name:c.name||''};$('#cp').value=p;$('#cn').value=S.c.name;$('#sg').innerHTML='';cinfo()}
 function cinfo(){const i=$('#ci');if(!i)return;const k=S.cust[S.c.phone];if(!k){i.innerHTML='';return}const d=dueOf(S.c.phone),n=(S.led.byC[S.c.phone]||{}).n||k.visits;
-  i.innerHTML=`<div class="rw" style="border:0;background:var(--pl);border-radius:12px;padding:10px 12px"><div style="flex:1;min-width:140px"><b>Returning customer</b><div class="mu sm">${n} bills · last visit ${ago(k.last||0)}</div></div>${d>0?`<span class="pill er">Pending ${fm(d)}</span><button class="btn g sm" onclick="payForm('${S.c.phone}')">Receive</button>`:'<span class="pill ok">No pending</span>'}<button class="btn g sm" onclick="openC('${S.c.phone}')">History</button></div>`}
+  i.innerHTML=`<div class="rw" style="border:0;background:var(--pl);border-radius:12px;padding:10px 12px"><div style="flex:1;min-width:140px"><b>Returning customer</b><div class="mu sm">${esc(n)} bills · last visit ${ago(k.last||0)}</div></div>${d>0?`<span class="pill er">Pending ${fm(d)}</span><button class="btn g sm" onclick="payForm('${esc(S.c.phone)}')">Receive</button>`:'<span class="pill ok">No pending</span>'}<button class="btn g sm" onclick="openC('${esc(S.c.phone)}')">History</button></div>`}
 function openC(p){S.vc=p;S.tab='cd';render(true)}
 function newFor(p){const c=S.cust[p]||{};S.c={phone:p,name:c.name||''};go('bill')}
-function addCart(o){const id=o.k||o.n+'|'+o.p,f=S.cart.find(c=>c.id===id);if(f)f.q=Math.min(MAXQ,f.q+1);else S.cart.push({...o,id,q:1});S.fresh=id;drawCart()}
+function addCart(o){const id=o.k||o.n+'|'+o.p,f=S.cart.find(c=>c.id===id);
+  if(f)f.q=Math.min(MAXQ,f.q+1);else S.cart.push({...o,id,q:1});
+  const e=stockErr();if(e){if(f)f.q--;else S.cart.pop();toast(e,'er')}
+  S.fresh=id;drawCart()}
 function addKey(k){const i=S.items[k];if(i)addCart({k,n:i.name,p:i.price,u:i.unit||'pc',t:S.p.taxOn?+i.tax||0:0})}
 function addManual(){const n=$('#mn').value.trim(),pv=$('#mp').value;if(!n||pv===''||!(+pv>=0)||+pv>MAXP)return toast('Enter an item name and a valid price','er');addCart({n,p:r2(+pv),u:'pc',t:S.p.taxOn?+S.p.taxRate||0:0});$('#mn').value=$('#mp').value=''}
-function qty(i,d){S.cart[i].q=Math.min(MAXQ,S.cart[i].q+d);if(S.cart[i].q<1)S.cart.splice(i,1);drawCart()}
+function qty(i,d){const x=S.cart[i];x.q=Math.min(MAXQ,x.q+d);
+  if(d>0){const e=stockErr();if(e){x.q-=d;toast(e,'er')}}
+  if(x.q<1)S.cart.splice(i,1);drawCart()}
 function drawCart(){const c=$('#cart');if(!c)return;
   c.innerHTML=`<h3>${I('receipt')}Current invoice ${S.cart.length?`<span class="bd">${S.cart.reduce((a,x)=>a+x.q,0)}</span>`:''}</h3>`+(S.cart.length?S.cart.map((x,i)=>`<div class="ln ${S.fresh===x.id?'pop':''}"><div class="nm"><b>${esc(x.n)}</b><div class="mu sm">${fm(x.p)} × ${x.q} ${esc(x.u)}</div></div><div class="qt"><button onclick="qty(${i},-1)">−</button><b>${x.q}</b><button onclick="qty(${i},1)">+</button></div><b style="min-width:70px;text-align:right">${fm(x.p*x.q)}</b></div>`).join('')+
   `<div class="g2" style="margin-top:14px"><div class="f"><label>Discount</label><input id="dsc" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0" value="${S.disc||''}" oninput="onDisc(this)"></div><div class="f"><label>Type</label><select onchange="S.dt=this.value;onDisc($('#dsc'))"><option value="flat" ${S.dt==='flat'?'selected':''}>Amount</option><option value="pct" ${S.dt==='pct'?'selected':''}>Percent %</option></select></div></div>
@@ -422,6 +579,7 @@ const SV=firebase.database.ServerValue;
 let DR=null; // current sale attempt: {id,no,noP,write,bill,s}
 const sig=()=>JSON.stringify([S.c.phone,S.c.name,S.cart.map(c=>[c.id,c.q,c.p]),S.disc,S.dt,S.pay,S.adv,S.notes]);
 const tmo=(p,ms)=>Promise.race([p,new Promise((_,r)=>setTimeout(()=>r(Object.assign(new Error('slow'),{code:'slow'})),ms))]);
+const rejMsg=e=>e&&e.code==='PERMISSION_DENIED'?'rejected by the server (not enough stock, duplicate number, or invalid data)':(e&&e.message)||'unknown error';
 
 async function reserveNo(){
   const rr=await S.ref.child('profile/next').transaction(n=>(n||1)+1);
@@ -433,10 +591,12 @@ async function reserveNo(){
 function buildUpdate(id,bill){
   const up={},cp='customers/'+bill.phone+'/';
   up['bills/'+id]=bill;
+  up['invNos/'+bill.no]=id;               // unique invoice-number index (server rule rejects a second use)
   up[cp+'phone']=bill.phone;
   if(bill.cname)up[cp+'name']=bill.cname;
   up[cp+'visits']=SV.increment(1);
   up[cp+'spent']=SV.increment(bill.total);
+  up[cp+'due']=SV.increment(bill.due);    // running outstanding balance, updated atomically with the bill
   up[cp+'last']=bill.date;
   bill.items.forEach(i=>{
     if(i.k&&S.items[i.k]&&typeof S.items[i.k].stock==='number')
@@ -455,6 +615,7 @@ function checkSale(t){
   if(S.dt!=='pct'&&dv>t.sub+.005)return'Discount cannot exceed the subtotal';
   if(S.pay==='Credit'){if(ad<0)return'Advance cannot be negative';if(ad>t.total+.005)return'Advance cannot exceed the invoice total'}
   if(!(t.total>=0)||t.total>MAXAMT)return'Invoice total is out of range';
+  const se=stockErr();if(se)return se;
   return''}
 function onDisc(el){let v=parseFloat(el.value);if(!isFinite(v)){S.disc=0;return tot()}
   const mx=S.dt==='pct'?100:calc().sub;
@@ -478,15 +639,31 @@ const IDB={p:null,
   all(st){return this.run(st,'readonly',s=>s.getAll())}};
 const WR=new Map(),SY={run:false}; // WR: id -> in-flight atomic write (never sent twice)
 const outPut=e=>IDB.put('outbox',{...e,uid:S.uid}).then(()=>true,()=>false);
-async function pendRefresh(){try{const l=(await IDB.all('outbox')).filter(e=>e.uid===S.uid);S.pend=l.filter(e=>e.state!=='failed').length;S.failed=l.filter(e=>e.state==='failed')}catch(e){S.pend=0;S.failed=[]}syncUI()}
+/* pendRefresh: reads the outbox and rebuilds (a) pending counts, (b) reserved stock, (c) pending bills/payments for the ledger */
+async function pendRefresh(){
+  try{const l=(await IDB.all('outbox')).filter(e=>e.uid===S.uid),q=l.filter(e=>e.state!=='failed');
+    S.pend=q.length;S.failed=l.filter(e=>e.state==='failed');S.pq={};S.pb=[];S.pp=[];
+    q.forEach(e=>{
+      if(e.t==='bill'){if(S.bills[e.id])return;S.pb.push({...e.bill,id:e.id});e.bill.items.forEach(i=>{if(i.k)S.pq[i.k]=(S.pq[i.k]||0)+i.q})}
+      else if(!S.pays[e.id])S.pp.push({...e.pay,id:e.id})})
+  }catch(e){S.pend=0;S.failed=[];S.pq={};S.pb=[];S.pp=[]}
+  ledger();syncUI()}
 function syncUI(){const e=$('#sy');if(e){const off=S.ready&&!S.online,n=S.pend||0,f=(S.failed||[]).length;e.hidden=!(off||n||f);e.className='pill '+(f?'er':off?'wn':'ok');e.textContent=f?f+' failed to sync':off?(n?'Offline · '+n+' queued':'Offline'):n+' syncing…'}renderSyncCard()}
 function devCode(){try{let c=localStorage.getItem('dev');if(!c){c=Math.random().toString(36).slice(2,5).toUpperCase();localStorage.setItem('dev',c)}return c}catch(e){return'X'+Math.floor(Math.random()*90+10)}}
 function offlineNo(){let n;try{n=(+localStorage.getItem('offseq')||0)+1;localStorage.setItem('offseq',n)}catch(e){n=Date.now()%10000}return(S.p.prefix==null?'INV-':S.p.prefix)+devCode()+'-'+String(n).padStart(4,'0')}
 function send(e){ // e:{id,t:'bill'|'pay',bill|pay}
   if(WR.has(e.id))return WR.get(e.id);
-  const w=e.t==='pay'?S.ref.child('payments/'+e.id).set(e.pay):S.ref.update(buildUpdate(e.id,e.bill));
+  // payment + customer due are ONE atomic update; a replayed payment already exists, so the server rule rejects the whole thing
+  const w=e.t==='pay'
+    ?S.ref.update({['payments/'+e.id]:e.pay,['customers/'+e.pay.phone+'/due']:SV.increment(-e.pay.amt)})
+    :S.ref.update(buildUpdate(e.id,e.bill));
   const p=w.then(()=>{WR.delete(e.id);return IDB.del('outbox',e.id).catch(()=>{}).then(()=>pendRefresh())},x=>{WR.delete(e.id);throw x});
   p.catch(()=>{});WR.set(e.id,p);return p}
+const onServer=async e=>(await tmo(S.ref.child((e.t==='pay'?'payments/':'bills/')+e.id).once('value'),8000)).exists();
+async function dupNo(e){if(e.t!=='bill')return false;
+  const s=await tmo(S.ref.child('invNos/'+e.bill.no).once('value'),8000);
+  if(!s.exists()||s.val()===e.id)return false;
+  e.bill.no=await reserveNo();await IDB.put('outbox',{...e,uid:S.uid});return true}
 async function syncOut(){
   if(!S.ref||!S.ready||!S.online||SY.run)return;
   SY.run=true;let ok=0;
@@ -496,7 +673,12 @@ async function syncOut(){
       const have=e.t==='pay'?S.pays[e.id]:S.bills[e.id];
       if(!WR.has(e.id)&&have){await IDB.del('outbox',e.id);continue} // already on the server (earlier send or another tab/device)
       try{await tmo(send(e),15000);ok++}
-      catch(x){if(x.code==='slow')break;e.tries=(e.tries||0)+1;if(e.tries>=3){e.state='failed';e.err=x.message}await IDB.put('outbox',e)}
+      catch(x){if(x.code==='slow')break;
+        try{
+          if(await onServer(e)){await IDB.del('outbox',e.id);ok++;continue} // replay rejected because it is already saved
+          if(await dupNo(e))continue;                                        // number clash -> new number, retried next cycle
+        }catch(y){if(y.code==='slow')break}
+        e.tries=(e.tries||0)+1;if(e.tries>=3){e.state='failed';e.err=rejMsg(x)}await IDB.put('outbox',e)}
     }};
   try{if(navigator.locks)await navigator.locks.request('ebilling-sync-'+S.uid,{ifAvailable:true},l=>l?body():0);else await body()}catch(x){console.error('sync',x)}
   SY.run=false;await pendRefresh();
@@ -504,7 +686,14 @@ async function syncOut(){
 function checkNeg(){const n=Object.values(S.items).filter(i=>typeof i.stock==='number'&&i.stock<0);if(n.length)toast('Stock went negative after sync ('+n.slice(0,3).map(i=>i.name).join(', ')+') — please recount','er')}
 async function retryOut(id){try{const e=(await IDB.all('outbox')).find(x=>x.id===id);if(e){e.state='queued';e.tries=0;await IDB.put('outbox',e)}}catch(x){}await pendRefresh();syncOut()}
 async function dropOut(id){if(!confirm('Discard this unsynced record? It was never saved to the server and cannot be recovered.'))return;try{await IDB.del('outbox',id)}catch(x){}pendRefresh()}
-function afterData(){pendRefresh().then(()=>{if(S.pend&&S.online)syncOut()});if(!S.abDone){S.abDone=true;autoBackup()}}
+/* one-time migration: give every existing customer a numeric `due` so the new atomic payment rule works */
+function migrateDue(){
+  if(!S.online||!S.ready||S.p.dueV||S.pend||S.migBusy)return;
+  const u={};Object.keys(S.cust).forEach(p=>{if(typeof S.cust[p].due!=='number')u['customers/'+p+'/due']=Math.max(0,dueOf(p))});
+  if(!Object.keys(S.cust).length&&!S.p.name)return; // brand-new empty account: nothing to migrate
+  u['profile/dueV']=1;S.migBusy=true;
+  S.ref.update(u).then(()=>{S.migBusy=false},e=>{S.migBusy=false;console.warn('due migration failed',e)})}
+function afterData(){pendRefresh().then(()=>{if(S.pend&&S.online)syncOut();migrateDue()});if(!S.abDone){S.abDone=true;autoBackup()}}
 addEventListener('online',()=>{syncUI();syncOut()});addEventListener('offline',syncUI);
 setInterval(()=>{if(S.pend&&S.online)syncOut()},3e4);
 setInterval(()=>{if(S.ready&&S.uid)autoBackup()},36e5);
@@ -530,7 +719,7 @@ async function gen(){
         notes:S.notes.trim(),cur:S.p.cur||'INR',key:d.id};
       d.s=sig();
       d.e={id:d.id,t:'bill',bill:d.bill,created:Date.now(),tries:0,state:'queued'};
-      await outPut(d.e);pendRefresh(); // persisted BEFORE any network write: survives reload / crash
+      await outPut(d.e);await pendRefresh(); // persisted BEFORE any network write: survives reload / crash
     }
     if(!S.online)return finish(d,true); // offline: safely queued, syncs automatically
     await tmo(send(d.e),10000);          // timeout = only wait, NEVER resend
@@ -538,14 +727,14 @@ async function gen(){
     S.busy=false;btn&&btn.classList.remove('load');
     if(e.code==='slow')return toast('Network is slow — invoice is saved on this device and syncing. Tap again; it will not duplicate.','er');
     IDB.del('outbox',d.id).catch(()=>{});pendRefresh();d.bill=null;d.e=null; // rejected atomically => nothing saved
-    return toast('Could not save: '+e.message,'er')}
+    return toast('Could not save: '+rejMsg(e),'er')}
   finish(d,false)}
 function finish(d,queued){
   const bill={...d.bill,id:d.id},same=d.s===sig();
   DR=null;S.busy=false;S.last=bill;const btn=$('#gb');btn&&btn.classList.remove('load');
   if(same){S.cart=[];S.disc=0;S.adv=0;S.notes='';S.pay='Cash';S.c={phone:'',name:''}}
   else toast('Previous attempt '+bill.no+' was saved — your current cart is unchanged');
-  modal(`<svg width="84" height="84" viewBox="0 0 52 52" fill="none" stroke="#059669" stroke-width="3" stroke-linecap="round"><circle class="cc" cx="26" cy="26" r="24"/><path class="ck" d="M15 27l8 8 14-16"/></svg><h2 style="margin:12px 0 4px">Invoice created</h2><p class="mu">${esc(bill.no)} · ${fm(bill.total)}${bill.due>0?' · Due '+fm(bill.due):''}</p>${queued?'<p class="sm" style="color:var(--ok);margin-top:6px">Saved offline — it will sync automatically when you are back online.</p>':''}<div style="display:grid;gap:10px;margin-top:22px"><button class="btn wa b" onclick="share(S.last)">${I('send')}Send on WhatsApp</button><button class="btn g b" onclick="makePDF(S.last).save('Invoice-${esc(bill.no)}.pdf')">${I('dl')}Download PDF</button><button class="btn g b" onclick="closeModal()">New sale</button></div>`);
+  modal(`<svg width="84" height="84" viewBox="0 0 52 52" fill="none" stroke="#059669" stroke-width="3" stroke-linecap="round"><circle class="cc" cx="26" cy="26" r="24"/><path class="ck" d="M15 27l8 8 14-16"/></svg><h2 style="margin:12px 0 4px">Invoice created</h2><p class="mu">${esc(bill.no)} · ${fm(bill.total)}${bill.due>0?' · Due '+fm(bill.due):''}</p>${queued?'<p class="sm" style="color:var(--ok);margin-top:6px">Saved offline — it will sync automatically when you are back online.</p>':''}<div style="display:grid;gap:10px;margin-top:22px"><button class="btn wa b" onclick="share(S.last)">${I('send')}Send on WhatsApp</button><button class="btn g b" onclick="makePDF(S.last).save('Invoice-'+S.last.no+'.pdf')">${I('dl')}Download PDF</button><button class="btn g b" onclick="closeModal()">New sale</button></div>`);
   render(false)}
 
 /* ---------- RECEIVE PAYMENT (idempotent + offline-safe) ---------- */
@@ -557,18 +746,18 @@ async function recPay(p){
   if(a>d+.001)return toast('Amount cannot exceed the pending '+fm(d),'er');
   S.payBusy=true;
   const e={id:S.ref.child('payments').push().key,t:'pay',pay:{phone:p,amt:a,date:Date.now(),method:$('#pm').value},created:Date.now(),tries:0,state:'queued'};
-  await outPut(e);pendRefresh();
-  if(!S.online){S.payBusy=false;closeModal();return toast('Saved offline — will sync when you are back online')}
+  await outPut(e);await pendRefresh();
+  if(!S.online){S.payBusy=false;closeModal();render(false);return toast('Saved offline — will sync when you are back online')}
   try{await tmo(send(e),10000);toast('Payment recorded')}
-  catch(x){if(x.code==='slow')toast('Network slow — payment is saved on this device and syncing');else{IDB.del('outbox',e.id).catch(()=>{});pendRefresh();S.payBusy=false;return toast(x.message,'er')}}
-  S.payBusy=false;closeModal()}
+  catch(x){if(x.code==='slow')toast('Network slow — payment is saved on this device and syncing');else{IDB.del('outbox',e.id).catch(()=>{});pendRefresh();S.payBusy=false;return toast('Could not save payment: '+rejMsg(x),'er')}}
+  S.payBusy=false;closeModal();render(false)}
 
 /* ---------- PDF & SHARING ---------- */
-function hex2rgb(h){h=h.replace('#','');if(h.length===3)h=h.split('').map(c=>c+c).join('');const n=parseInt(h,16);return[n>>16,n>>8&255,n&255]}
+function hex2rgb(h){h=okCol(h)?h:'#4f46e5';h=h.replace('#','');if(h.length===3)h=h.split('').map(c=>c+c).join('');const n=parseInt(h,16);return[n>>16,n>>8&255,n&255]}
 function makePDF(b){b=live(b);
   const {jsPDF}=window.jspdf,d=new jsPDF(),p=S.p,W=210,ac=hex2rgb(p.color||'#4f46e5'),M=n=>(b.cur||'INR')+' '+(+n||0).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
   d.setFillColor(...ac);d.rect(0,0,W,42,'F');let x=14;
-  if(p.logo){try{d.setFillColor(255,255,255);d.roundedRect(14,8,26,26,3,3,'F');d.addImage(p.logo,'JPEG',15,9,24,24);x=46}catch(e){}}
+  if(okLogo(p.logo)){try{d.setFillColor(255,255,255);d.roundedRect(14,8,26,26,3,3,'F');d.addImage(p.logo,'JPEG',15,9,24,24);x=46}catch(e){}}
   d.setTextColor(255);d.setFont('helvetica','bold');d.setFontSize(18);d.text(String(p.name||'Business').slice(0,28),x,19);
   d.setFont('helvetica','normal');d.setFontSize(8.5);d.text([p.addr,[p.phone,p.email].filter(Boolean).join('  |  '),p.taxId&&(p.taxName||'Tax ID')+': '+p.taxId].filter(Boolean).map(s=>String(s).slice(0,60)),x,25.5);
   d.setFontSize(22);d.setFont('helvetica','bold');d.text('INVOICE',W-14,20,{align:'right'});d.setFontSize(9);d.setFont('helvetica','normal');d.text(String(b.no),W-14,28,{align:'right'});
@@ -588,8 +777,12 @@ function makePDF(b){b=live(b);
   d.setFontSize(8.5);d.setTextColor(100);let ly=y+6;
   [b.notes&&'Note: '+b.notes,p.upi&&'Pay via UPI / details: '+p.upi,p.notes].filter(Boolean).forEach(t=>{const l=d.splitTextToSize(t,W-28);if(ly+l.length*4>278){d.addPage();ly=24}d.text(l,14,ly);ly+=l.length*4+3});
   d.setFontSize(8);d.setTextColor(150);d.text('Thank you for your business!',W/2,289,{align:'center'});return d}
-function ledger(){const bs=Object.values(S.bills).sort((a,b)=>a.date-b.date),pool={},byB={},byC={};
-  Object.values(S.pays).forEach(p=>pool[p.phone]=(pool[p.phone]||0)+(+p.amt||0));
+/* ledger: server bills/payments PLUS those still queued offline, so outstanding is always accurate */
+function ledger(){
+  const B={...S.bills};(S.pb||[]).forEach(b=>{if(!B[b.id])B[b.id]=b});
+  const P={...S.pays};(S.pp||[]).forEach(p=>{if(!P[p.id])P[p.id]=p});
+  const bs=Object.values(B).sort((a,b)=>a.date-b.date),pool={},byB={},byC={};
+  Object.values(P).forEach(p=>pool[p.phone]=(pool[p.phone]||0)+(+p.amt||0));
   bs.forEach(b=>{const u=Math.min(b.due||0,pool[b.phone]||0);pool[b.phone]=(pool[b.phone]||0)-u;const d=r2((b.due||0)-u);byB[b.id]={due:d};const c=byC[b.phone]||(byC[b.phone]={due:0,billed:0,n:0,last:0});c.due=r2(c.due+d);c.billed=r2(c.billed+b.total);c.n++;c.last=Math.max(c.last,b.date)});
   S.led={byB,byC}}
 const dueOf=p=>(S.led.byC[p]||{}).due||0;
@@ -606,12 +799,106 @@ async function share(b){b=live(b);
 
 /* ---------- INVOICES & CUSTOMERS ---------- */
 function ilist(){const q=S.vq.toLowerCase(),a=Object.values(S.bills).sort((x,y)=>y.date-x.date).filter(b=>(S.vf==='all'||(S.vf==='due')===(bdue(b)>0))&&((b.cname||'')+b.phone+b.no).toLowerCase().includes(q)).slice(0,100);
-  $('#il').innerHTML=a.length?a.map(b=>{const d=bdue(b);return`<div class="rw"><div class="ab" style="cursor:pointer" onclick="openC('${b.phone}')">${ini({name:b.cname})}</div><div style="flex:1;min-width:120px;cursor:pointer" onclick="openC('${b.phone}')"><b>${esc(b.cname||'+'+b.phone)}</b><div class="mu sm">${esc(b.no)} · ${fd(b.date)} · ${esc(b.pay||'Cash')}</div></div><div style="text-align:right"><b>${fm(b.total)}</b><br><span class="pill ${d>0?'er':'ok'}">${d>0?(d<b.total?'Part-paid · Due '+fm(d):'Due '+fm(d)):'Paid'}</span></div><button class="btn g sm" title="Download PDF" onclick="pdfOf('${b.id}')">${I('dl')}</button><button class="btn wa sm" title="Send on WhatsApp" onclick="shareNo('${b.id}')">${I('send')}</button></div>`}).join(''):empty('file','No invoices found','Create a sale and it will appear here')}
-function clist(){const q=S.cq.toLowerCase(),a=Object.values(S.cust).sort((x,y)=>dueOf(y.phone)-dueOf(x.phone)||y.spent-x.spent).filter(c=>((c.name||'').toLowerCase().includes(q)||c.phone.includes(q))&&(S.cf==='all'||dueOf(c.phone)>0));
-  $('#cl').innerHTML=a.length?a.map(c=>{const d=dueOf(c.phone);return`<div class="rw"><div class="ab" style="cursor:pointer" onclick="openC('${c.phone}')">${ini(c)}</div><div style="flex:1;min-width:120px;cursor:pointer" onclick="openC('${c.phone}')"><b>${esc(c.name||'—')}</b><div class="mu sm">+${esc(c.phone)} · ${c.visits} visits${c.last?' · '+ago(c.last):''}</div></div><b>${fm(c.spent)}</b>${d>0?`<span class="pill er">Due ${fm(d)}</span><button class="btn g sm" onclick="payForm('${c.phone}')">Receive</button><button class="btn wa sm" title="Send reminder" onclick="remind('${c.phone}')">${I('send')}</button>`:''}</div>`}).join(''):empty('users','No customers found','Customers are added automatically when you create invoices')}
-function payForm(p){const c=S.cust[p]||{},d=dueOf(p);modal(`<h3 style="font-size:18px;margin-bottom:4px">Receive payment</h3><p class="mu" style="margin-bottom:16px">${esc(c.name||'+'+p)} · Outstanding ${fm(d)}</p>${fld('pa','Amount received',d,'number')}${sel('pm','Payment method',['Cash','UPI','Card'].map(m=>[m,m]),'Cash')}<div class="g2"><button class="btn g b" onclick="closeModal()">Cancel</button><button class="btn b" onclick="recPay('${p}')">Record payment</button></div>`,1)}
-function remind(p){const c=S.cust[p];window.open(`https://wa.me/${waNum(p)}?text=${encodeURIComponent(`Hello ${c.name||''}, a friendly reminder from ${S.p.name}: a balance of ${fm(dueOf(p))} is pending.${S.p.upi?' Pay via '+S.p.upi+'.':''} Thank you!`)}`,'_blank')}
+  $('#il').innerHTML=a.length?a.map(b=>{const d=bdue(b);return`<div class="row"><div class="ab" style="cursor:pointer" onclick="openC('${esc(b.phone)}')">${ini({name:b.cname})}</div><div class="inf" style="cursor:pointer" onclick="openC('${esc(b.phone)}')"><b>${esc(b.cname||'+'+b.phone)}</b><div class="mu sm">${esc(b.no)} · ${fd(b.date)} · ${esc(b.pay||'Cash')}</div></div><div class="amt"><b>${fm(b.total)}</b><span class="pill ${d>0?'er':'ok'}">${d>0?(d<b.total?'Part-paid · Due '+fm(d):'Due '+fm(d)):'Paid'}</span></div><div class="ac"><button class="btn g sm ic" title="Download PDF" onclick="pdfOf('${esc(b.id)}')">${I('dl')}</button><button class="btn wa sm ic" title="Send on WhatsApp" onclick="shareNo('${esc(b.id)}')">${I('send')}</button><button class="btn g sm ic" title="Edit" onclick="billEdit('${esc(b.id)}')">${I('edit')}</button><button class="btn dn sm ic" title="Delete" onclick="billDel('${esc(b.id)}')">${I('trash')}</button></div></div>`}).join(''):empty('file','No invoices found','Create a sale and it will appear here')}
+function clist(){const q=S.cq.toLowerCase(),a=Object.values(S.cust).filter(c=>c&&c.phone).sort((x,y)=>dueOf(y.phone)-dueOf(x.phone)||(y.spent||0)-(x.spent||0)).filter(c=>((c.name||'').toLowerCase().includes(q)||c.phone.includes(q))&&(S.cf==='all'||dueOf(c.phone)>0));
+  $('#cl').innerHTML=a.length?a.map(c=>{const d=dueOf(c.phone);return`<div class="row"><div class="ab" style="cursor:pointer" onclick="openC('${esc(c.phone)}')">${ini(c)}</div><div class="inf" style="cursor:pointer" onclick="openC('${esc(c.phone)}')"><b>${esc(c.name||'—')}</b><div class="mu sm">+${esc(c.phone)} · ${esc(c.visits)} visits${c.last?' · '+ago(c.last):''}</div></div><div class="amt"><b>${fm(c.spent)}</b><span class="mu sm">billed</span></div>${d>0?`<div class="ac"><span class="pill er">Due ${fm(d)}</span><button class="btn g sm" onclick="payForm('${esc(c.phone)}')">Receive</button><button class="btn wa sm ic" title="Send reminder" onclick="remind('${esc(c.phone)}')">${I('send')}</button></div>`:''}</div>`}).join(''):empty('users','No customers found','Customers are added automatically when you create invoices')}
+function payForm(p){const c=S.cust[p]||{},d=dueOf(p);modal(`<h3 style="font-size:18px;margin-bottom:4px">Receive payment</h3><p class="mu" style="margin-bottom:16px">${esc(c.name||'+'+p)} · Outstanding ${fm(d)}</p>${fld('pa','Amount received',d,'number')}${sel('pm','Payment method',['Cash','UPI','Card'].map(m=>[m,m]),'Cash')}<div class="g2"><button class="btn g b" onclick="closeModal()">Cancel</button><button class="btn b" onclick="recPay('${esc(p)}')">Record payment</button></div>`,1)}
+function remind(p){const c=S.cust[p]||{};window.open(`https://wa.me/${waNum(p)}?text=${encodeURIComponent(`Hello ${c.name||''}, a friendly reminder from ${S.p.name}: a balance of ${fm(dueOf(p))} is pending.${S.p.upi?' Pay via '+S.p.upi+'.':''} Thank you!`)}`,'_blank')}
 function offer(p){const t=$('#of').value.trim();if(!t)return toast('Write an offer message first','er');window.open(`https://wa.me/${waNum(p)}?text=${encodeURIComponent(S.p.name+': '+t)}`,'_blank')}
+
+/* ---------- EDIT / DELETE ---------- */
+const stockMap=(items,sign)=>{const m={};(items||[]).forEach(i=>{if(i.k)m[i.k]=(m[i.k]||0)+sign*i.q});return m};
+function applyStock(up,m){Object.entries(m).forEach(([k,d])=>{if(d&&S.items[k]&&typeof S.items[k].stock==='number')up['items/'+k+'/stock']=SV.increment(d)})}
+/* customer's outstanding balance recomputed from scratch (never drifts):
+   o.bill+o.nb = replace/remove a bill, o.pay+o.na = replace/remove a payment */
+function dueFor(p,o={}){let d=0;
+  Object.values(S.bills).forEach(b=>{if(b.phone!==p)return;if(b.id===o.bill)b=o.nb;if(b)d+=b.due||0});
+  Object.values(S.pays).forEach(x=>{if(x.phone!==p)return;if(x.id===o.pay){if(o.na!=null)d-=o.na}else d-=x.amt});
+  return Math.max(0,r2(d))}
+async function safeCopy(){try{await snapshot(true)}catch(e){}}
+
+/* --- Invoice edit --- */
+function billEdit(id){const b=S.bills[id];if(!b)return;
+  S.eb={id,items:b.items.map(i=>({...i})),paid:b.paid==null?b.total:b.paid,old:JSON.parse(JSON.stringify(b))};
+  modal(`<h3 style="font-size:18px;margin-bottom:2px">Edit invoice</h3><p class="mu sm" style="margin-bottom:12px">${esc(b.no)} · +${esc(b.phone)}</p>
+  ${fld('xn','Customer name',b.cname)}
+  <div class="f"><label>Items (price · qty)</label><div id="el"></div></div>
+  <div class="g2">${fld('xd','Discount (amount)',b.discount||0,'number')}
+  <div class="f"><label>Payment method</label><select id="xp" onchange="editAdv()">${['Cash','UPI','Card','Credit'].map(m=>`<option ${m===(b.pay||'Cash')?'selected':''}>${m}</option>`).join('')}</select></div></div>
+  <div id="eadv"></div>${fld('xno','Note',b.notes)}
+  <div id="et" style="margin-bottom:10px"></div>
+  <div class="g2"><button class="btn g b" onclick="closeModal()">Cancel</button><button class="btn b" id="esb" onclick="editSave()">Save changes</button></div>`,1);
+  $('#xd').setAttribute('oninput','editTot()');editAdv();editDraw()}
+function editAdv(){const e=S.eb,c=$('#xp').value==='Credit';
+  $('#eadv').innerHTML=c?`<div class="f"><label>Amount paid at sale</label><input id="xa" type="number" inputmode="decimal" value="${e.paid}" oninput="editTot()"></div>`:'';editTot()}
+function editDraw(){const e=S.eb;
+  $('#el').innerHTML=e.items.length?e.items.map((i,n)=>`<div class="ln"><div class="nm"><b>${esc(i.n)}</b><div class="mu sm">${esc(i.u||'')}</div></div><input type="number" inputmode="decimal" placeholder="Price" value="${i.p}" style="width:82px" oninput="editSet(${n},'p',this.value)"><input type="number" inputmode="decimal" placeholder="Qty" value="${i.q}" style="width:62px" oninput="editSet(${n},'q',this.value)"><button class="btn dn sm" onclick="editRm(${n})">${I('trash')}</button></div>`).join(''):'<p class="mu sm">No items — add at least one or cancel.</p>';
+  editTot()}
+function editSet(n,k,v){S.eb.items[n][k]=parseFloat(v)||0;editTot()}
+function editRm(n){S.eb.items.splice(n,1);editDraw()}
+function editCalc(){const e=S.eb,sub=r2(e.items.reduce((a,i)=>a+i.p*i.q,0)),dv=Math.min(Math.max(+$('#xd').value||0,0),sub),f=sub?1-dv/sub:1,tax=r2(e.items.reduce((a,i)=>a+i.p*i.q*(i.t||0)/100,0)*f),total=r2(sub-dv+tax),pay=$('#xp').value,xa=$('#xa');
+  let paid=total;if(pay==='Credit')paid=r2(Math.min(Math.max(+(xa?xa.value:e.paid)||0,0),total));
+  return{sub,d:r2(dv),tax,total,pay,paid,due:r2(total-paid)}}
+function editTot(){const m=$('#et');if(!m||!S.eb)return;const t=editCalc();
+  m.innerHTML=`<div class="sm2"><span>Subtotal</span><span>${fm(t.sub)}</span></div>${t.d?`<div class="sm2"><span>Discount</span><span>− ${fm(t.d)}</span></div>`:''}${t.tax?`<div class="sm2"><span>Tax</span><span>${fm(t.tax)}</span></div>`:''}<div class="tt" style="margin-top:4px;padding:8px 0"><span>Total</span><b>${fm(t.total)}</b></div>${t.due>0?`<div class="sm2"><span>Balance due</span><b style="color:var(--er)">${fm(t.due)}</b></div>`:''}`}
+async function editSave(){const e=S.eb,o=e.old,items=e.items.filter(i=>i.q>0);
+  if(!items.length)return toast('At least one item is required','er');
+  if(items.some(i=>!(i.p>=0)||i.p>MAXP||i.q>MAXQ))return toast('An item has an invalid price or quantity','er');
+  const t=editCalc();if(!(t.total>=0)||t.total>MAXAMT)return toast('Invoice total is out of range','er');
+  const id=e.id,cp='customers/'+o.phone+'/',up={},nb={...o,
+    items:items.map(({k,n,p,q,u,t})=>({k:k||'',n,p,q,u:u||'pc',t:t||0})),
+    cname:$('#xn').value.trim(),sub:t.sub,discount:t.d,tax:t.tax,total:t.total,pay:t.pay,paid:t.paid,due:t.due,notes:$('#xno').value.trim()};
+  delete nb.id;up['bills/'+id]=nb;
+  if(nb.cname)up[cp+'name']=nb.cname;
+  const dt=r2(t.total-o.total);if(dt)up[cp+'spent']=SV.increment(dt);
+  up[cp+'due']=dueFor(o.phone,{bill:id,nb:{...nb,id}});
+  const m=stockMap(o.items,1);Object.entries(stockMap(nb.items,-1)).forEach(([k,v])=>m[k]=(m[k]||0)+v);applyStock(up,m);
+  const b=$('#esb');b&&b.classList.add('load');
+  await safeCopy();
+  try{await tmo(S.ref.update(up),10000);toast('Invoice updated')}
+  catch(x){if(x.code==='slow')toast('Network slow — change will sync automatically');else{b&&b.classList.remove('load');return toast('Could not save: '+rejMsg(x),'er')}}
+  S.eb=null;closeModal()}
+
+/* --- Invoice delete --- */
+async function billDel(id){const b=S.bills[id];if(!b)return;
+  if(!confirm('Delete invoice '+b.no+' ('+fm(b.total)+')?\nStock will be restored and customer totals adjusted.'))return;
+  const up={},cp='customers/'+b.phone+'/';
+  up['bills/'+id]=null;
+  up[cp+'visits']=SV.increment(-1);up[cp+'spent']=SV.increment(-b.total);
+  up[cp+'due']=dueFor(b.phone,{bill:id});
+  applyStock(up,stockMap(b.items,1));
+  await safeCopy();
+  S.ref.update(up).then(()=>toast('Invoice deleted'),e=>toast('Could not delete: '+rejMsg(e),'er'))}
+
+/* --- Payment edit / delete --- */
+function payEdit(id){const x=S.pays[id];if(!x)return;
+  modal(`<h3 style="font-size:18px;margin-bottom:12px">Edit payment</h3>${fld('qa','Amount received',x.amt,'number')}${sel('qm','Payment method',['Cash','UPI','Card'].map(m=>[m,m]),x.method||'Cash')}<div class="g2"><button class="btn g b" onclick="closeModal()">Cancel</button><button class="btn b" onclick="paySave('${esc(id)}')">Save</button></div>`,1)}
+async function paySave(id){const x=S.pays[id];if(!x)return;const a=r2($('#qa').value);
+  if(!(a>0)||a>MAXAMT)return toast('Enter a valid amount','er');
+  const up={};up['payments/'+id+'/amt']=a;up['payments/'+id+'/method']=$('#qm').value;up['payments/'+id+'/upd']=Date.now();
+  up['customers/'+x.phone+'/due']=dueFor(x.phone,{pay:id,na:a});
+  await safeCopy();
+  S.ref.update(up).then(()=>{closeModal();toast('Payment updated')},e=>toast('Could not save: '+rejMsg(e),'er'))}
+async function payDel(id){const x=S.pays[id];if(!x)return;
+  if(!confirm('Delete this payment of '+fm(x.amt)+'? The customer\'s pending balance will increase.'))return;
+  const up={};up['payments/'+id]=null;up['customers/'+x.phone+'/due']=dueFor(x.phone,{pay:id});
+  await safeCopy();
+  S.ref.update(up).then(()=>toast('Payment deleted'),e=>toast('Could not delete: '+rejMsg(e),'er'))}
+
+/* --- Customer edit / delete --- */
+function custEdit(p){const c=S.cust[p]||{};
+  modal(`<h3 style="font-size:18px;margin-bottom:2px">Edit customer</h3><p class="mu sm" style="margin-bottom:12px">+${esc(p)}</p>${fld('cn2','Name',c.name)}<div class="g2"><button class="btn g b" onclick="closeModal()">Cancel</button><button class="btn b" onclick="custSave('${esc(p)}')">Save</button></div>`,1)}
+function custSave(p){const n=$('#cn2').value.trim(),up={};
+  up['customers/'+p+'/name']=n||null;
+  Object.values(S.bills).filter(b=>b.phone===p).forEach(b=>up['bills/'+b.id+'/cname']=n);
+  S.ref.update(up).then(()=>{closeModal();toast('Customer updated')},e=>toast('Could not save: '+rejMsg(e),'er'))}
+async function custDel(p){const bs=Object.values(S.bills).filter(b=>b.phone===p),ps=Object.values(S.pays).filter(x=>x.phone===p);
+  if(!confirm('Delete this customer along with '+bs.length+' invoice(s) and '+ps.length+' payment(s)?\nStock will be restored. This cannot be undone.'))return;
+  const up={},sm={};up['customers/'+p]=null;
+  bs.forEach(b=>{up['bills/'+b.id]=null;Object.entries(stockMap(b.items,1)).forEach(([k,v])=>sm[k]=(sm[k]||0)+v)});
+  ps.forEach(x=>up['payments/'+x.id]=null);applyStock(up,sm);
+  await safeCopy();
+  S.ref.update(up).then(()=>{toast('Customer deleted');go('cust')},e=>toast('Could not delete: '+rejMsg(e),'er'))}
 </script>
 </body>
 </html>
