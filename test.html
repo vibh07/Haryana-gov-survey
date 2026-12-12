@@ -239,8 +239,7 @@ input,select,textarea{font-size:14px;padding:10px 12px}
     <div class="sg2"><button id="mL" class="on" onclick="setMode('login')">Sign in</button><button id="mS" onclick="setMode('signup')">Create account</button></div>
     <form onsubmit="submitAuth(event)">
       <div class="f"><label>Email</label><input id="em" type="email" autocomplete="email" placeholder="you@company.com" required></div>
-      <div class="f"><label>Password</label><input id="pw" type="password" autocomplete="current-password" placeholder="At least 6 characters" required></div>
-      <button class="btn b" id="ab" type="submit"><span id="abt">Sign in</span></button>
+<div style="text-align:right;margin:-2px 0 12px"><a href="#" id="fpw" onclick="forgotPass(event)" style="color:var(--pr);font-size:13px;font-weight:600;text-decoration:none">Forgot password?</a></div>      <button class="btn b" id="ab" type="submit"><span id="abt">Sign in</span></button>
     </form>
   </div></div>
 </section>
@@ -315,11 +314,22 @@ function modal(h,w){closeModal();const o=document.createElement('div');o.classNa
 function closeModal(){const o=$('#ov');if(o)o.remove()}
 
 /* ---------- AUTH ---------- */
-function setMode(m){S.mode=m;$('#mL').classList.toggle('on',m==='login');$('#mS').classList.toggle('on',m==='signup');$('#abt').textContent=m==='login'?'Sign in':'Create account';$('#pw').autocomplete=m==='login'?'current-password':'new-password'}
+function setMode(m){S.mode=m;$('#mL').classList.toggle('on',m==='login');$('#mS').classList.toggle('on',m==='signup');$('#abt').textContent=m==='login'?'Sign in':'Create account';$('#pw').autocomplete=m==='login'?'current-password':'new-password';$('#fpw').parentElement.hidden=m!=='login'}
 async function submitAuth(e){e.preventDefault();const b=$('#ab');b.classList.add('load');
   try{const em=$('#em').value.trim(),pw=$('#pw').value;await(S.mode==='login'?auth.signInWithEmailAndPassword(em,pw):auth.createUserWithEmailAndPassword(em,pw))}
   catch(x){toast(EM[x.code]||x.message,'er')}
   b.classList.remove('load')}
+  async function forgotPass(e){
+  e.preventDefault();
+  const em=$('#em').value.trim();
+  if(!em)return toast('Pehle upar Email box me apna email likho, phir dobara dabao','er');
+  const l=$('#fpw');l.style.opacity='.5';l.style.pointerEvents='none';
+  try{
+    await auth.sendPasswordResetEmail(em);
+    toast('Agar ye email registered hai to reset link bhej diya gaya. Inbox aur Spam check karo.');
+  }catch(x){toast(EM[x.code]||x.message,'er')}
+  setTimeout(()=>{l.style.opacity='';l.style.pointerEvents=''},30000); // 30 sec tak dobara click nahi (spam se bachav)
+}
 auth.onAuthStateChanged(u=>{
   if(!u){if(S.ref)S.ref.off();S.ref=null;S.ready=false;DR=null;S.busy=false;S.uid=null;S.pend=0;S.failed=[];S.pq={};S.pb=[];S.pp=[];S.migBusy=false;$('#au').hidden=false;$('#app').hidden=true;return}
   $('#au').hidden=true;$('#app').hidden=false;$('#av').textContent=(u.email||'E')[0].toUpperCase();
