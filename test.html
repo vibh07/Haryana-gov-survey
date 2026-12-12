@@ -734,7 +734,7 @@ function finish(d,queued){
   DR=null;S.busy=false;S.last=bill;const btn=$('#gb');btn&&btn.classList.remove('load');
   if(same){S.cart=[];S.disc=0;S.adv=0;S.notes='';S.pay='Cash';S.c={phone:'',name:''}}
   else toast('Previous attempt '+bill.no+' was saved — your current cart is unchanged');
-  modal(`<svg width="84" height="84" viewBox="0 0 52 52" fill="none" stroke="#059669" stroke-width="3" stroke-linecap="round"><circle class="cc" cx="26" cy="26" r="24"/><path class="ck" d="M15 27l8 8 14-16"/></svg><h2 style="margin:12px 0 4px">Invoice created</h2><p class="mu">${esc(bill.no)} · ${fm(bill.total)}${bill.due>0?' · Due '+fm(bill.due):''}</p>${queued?'<p class="sm" style="color:var(--ok);margin-top:6px">Saved offline — it will sync automatically when you are back online.</p>':''}<div style="display:grid;gap:10px;margin-top:22px"><button class="btn wa b" onclick="share(S.last)">${I('send')}Send on WhatsApp</button><button class="btn g b" onclick="makePDF(S.last).save('Invoice-'+S.last.no+'.pdf')">${I('dl')}Download PDF</button><button class="btn g b" onclick="closeModal()">New sale</button></div>`);
+  modal(`<svg width="84" height="84" viewBox="0 0 52 52" fill="none" stroke="#059669" stroke-width="3" stroke-linecap="round"><circle class="cc" cx="26" cy="26" r="24"/><path class="ck" d="M15 27l8 8 14-16"/></svg><h2 style="margin:12px 0 4px">Invoice created</h2><p class="mu">${esc(bill.no)} · ${fm(bill.total)}${bill.due>0?' · Due '+fm(bill.due):''}</p>${queued?'<p class="sm" style="color:var(--ok);margin-top:6px">Saved offline — it will sync automatically when you are back online.</p>':''}<div style="display:grid;gap:10px;margin-top:22px"><button class="btn wa b" onclick="share(S.last)">${I('send')}Send on WhatsApp</button><button class="btn g b" onclick="sharePDF(S.last)">${I('dl')}Send PDF</button><button class="btn g b" onclick="closeModal()">New sale</button></div>`);
   render(false)}
 
 /* ---------- RECEIVE PAYMENT (idempotent + offline-safe) ---------- */
@@ -791,17 +791,48 @@ const live=b=>{const d=bdue(b);return{...b,due:d,paid:r2(b.total-d)}};
 const findBill=id=>S.bills[id];
 function pdfOf(id){const b=findBill(id);if(b)makePDF(b).save('Invoice-'+b.no+'.pdf')}
 function shareNo(id){const b=findBill(id);if(b)share(b)}
-async function share(b){b=live(b);
+function billText(b){
+  const L=b.items.map((i,n)=>`${n+1}. ${i.n} × ${i.q} ${i.u||''} @ ${fm(i.p)} = ${fm(i.p*i.q)}`);
+  return [
+    `*${S.p.name}*`,
+    S.p.phone?`📞 ${S.p.phone}`:'',
+    `━━━━━━━━━━━━`,
+    `*Invoice:* ${b.no}`,
+    `*Date:* ${fd(b.date)}`,
+    `*Customer:* ${b.cname||('+'+b.phone)}`,
+    `━━━━━━━━━━━━`,
+    ...L,
+    `━━━━━━━━━━━━`,
+    `Subtotal: ${fm(b.sub==null?b.total:b.sub)}`,
+    b.discount?`Discount: - ${fm(b.discount)}`:'',
+    b.tax?`${b.taxName||'Tax'}: ${fm(b.tax)}`:'',
+    `*TOTAL: ${fm(b.total)}*`,
+    `Paid: ${fm(b.paid==null?b.total:b.paid)}`,
+    b.due>0?`*Balance due: ${fm(b.due)}*`:'',
+    S.p.upi?`Pay via: ${S.p.upi}`:'',
+    b.notes?`Note: ${b.notes}`:'',
+    ``,
+    `Thank you for shopping with us! 🙏`
+  ].filter(x=>x!=='').join('\n');
+}
+/* seedha customer ke number par chat khulti hai, bill text ke saath */
+function share(b){
+  b=live(b);
+  window.open(`https://wa.me/${waNum(b.phone)}?text=${encodeURIComponent(billText(b))}`,'_blank');
+}
+/* PDF bhejna ho to (phone ka share sheet) */
+async function sharePDF(b){
+  b=live(b);
   const pdf=makePDF(b),file=new File([pdf.output('blob')],`Invoice-${b.no}.pdf`,{type:'application/pdf'});
-  const msg=`Hello ${b.cname||''}, thank you for shopping with ${S.p.name}. Your invoice ${b.no} for ${fm(b.total)} is attached.${b.due>0?` Balance due: ${fm(b.due)}.`:''}`;
+  const msg=`Hello ${b.cname||''}, your invoice ${b.no} for ${fm(b.total)} is attached.`;
   if(navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({files:[file],text:msg});return}catch(e){if(e.name==='AbortError')return}}
-  pdf.save(`Invoice-${b.no}.pdf`);window.open(`https://wa.me/${waNum(b.phone)}?text=${encodeURIComponent(msg)}`,'_blank');toast('PDF downloaded — attach it in WhatsApp to send')}
+  pdf.save(`Invoice-${b.no}.pdf`);toast('PDF downloaded — WhatsApp me attach karke bhejein')}
 
 /* ---------- INVOICES & CUSTOMERS ---------- */
 function ilist(){const q=S.vq.toLowerCase(),a=Object.values(S.bills).sort((x,y)=>y.date-x.date).filter(b=>(S.vf==='all'||(S.vf==='due')===(bdue(b)>0))&&((b.cname||'')+b.phone+b.no).toLowerCase().includes(q)).slice(0,100);
   $('#il').innerHTML=a.length?a.map(b=>{const d=bdue(b);return`<div class="row"><div class="ab" style="cursor:pointer" onclick="openC('${esc(b.phone)}')">${ini({name:b.cname})}</div><div class="inf" style="cursor:pointer" onclick="openC('${esc(b.phone)}')"><b>${esc(b.cname||'+'+b.phone)}</b><div class="mu sm">${esc(b.no)} · ${fd(b.date)} · ${esc(b.pay||'Cash')}</div></div><div class="amt"><b>${fm(b.total)}</b><span class="pill ${d>0?'er':'ok'}">${d>0?(d<b.total?'Part-paid · Due '+fm(d):'Due '+fm(d)):'Paid'}</span></div><div class="ac"><button class="btn g sm ic" title="Download PDF" onclick="pdfOf('${esc(b.id)}')">${I('dl')}</button><button class="btn wa sm ic" title="Send on WhatsApp" onclick="shareNo('${esc(b.id)}')">${I('send')}</button><button class="btn g sm ic" title="Edit" onclick="billEdit('${esc(b.id)}')">${I('edit')}</button><button class="btn dn sm ic" title="Delete" onclick="billDel('${esc(b.id)}')">${I('trash')}</button></div></div>`}).join(''):empty('file','No invoices found','Create a sale and it will appear here')}
 function clist(){const q=S.cq.toLowerCase(),a=Object.values(S.cust).filter(c=>c&&c.phone).sort((x,y)=>dueOf(y.phone)-dueOf(x.phone)||(y.spent||0)-(x.spent||0)).filter(c=>((c.name||'').toLowerCase().includes(q)||c.phone.includes(q))&&(S.cf==='all'||dueOf(c.phone)>0));
-  $('#cl').innerHTML=a.length?a.map(c=>{const d=dueOf(c.phone);return`<div class="row"><div class="ab" style="cursor:pointer" onclick="openC('${esc(c.phone)}')">${ini(c)}</div><div class="inf" style="cursor:pointer" onclick="openC('${esc(c.phone)}')"><b>${esc(c.name||'—')}</b><div class="mu sm">+${esc(c.phone)} · ${esc(c.visits)} visits${c.last?' · '+ago(c.last):''}</div></div><div class="amt"><b>${fm(c.spent)}</b><span class="mu sm">billed</span></div>${d>0?`<div class="ac"><span class="pill er">Due ${fm(d)}</span><button class="btn g sm" onclick="payForm('${esc(c.phone)}')">Receive</button><button class="btn wa sm ic" title="Send reminder" onclick="remind('${esc(c.phone)}')">${I('send')}</button></div>`:''}</div>`}).join(''):empty('users','No customers found','Customers are added automatically when you create invoices')}
+  $('#cl').innerHTML=a.length?a.map(c=>{const d=dueOf(c.phone);return`<div class="row"><div class="ab" style="cursor:pointer" onclick="openC('${esc(c.phone)}')">${ini(c)}</div><div class="inf" style="cursor:pointer" onclick="openC('${esc(c.phone)}')"><b>${esc(c.name||'—')}</b><div class="mu sm">+${esc(c.phone)} · ${esc(c.visits)} visits${c.last?' · '+ago(c.last):''}</div></div><div class="amt"><b>${fm(c.spent)}</b><span class="mu sm">billed</span></div><div class="ac">${d>0?`<span class="pill er">Due ${fm(d)}</span><button class="btn g sm" onclick="payForm('${esc(c.phone)}')">Receive</button><button class="btn wa sm ic" title="Send reminder" onclick="remind('${esc(c.phone)}')">${I('send')}</button>`:''}<button class="btn dn sm ic" title="Delete customer" onclick="custDel('${esc(c.phone)}')">${I('trash')}</button></div></div>`}).join(''):empty('users','No customers found','Customers are added automatically when you create invoices')}
 function payForm(p){const c=S.cust[p]||{},d=dueOf(p);modal(`<h3 style="font-size:18px;margin-bottom:4px">Receive payment</h3><p class="mu" style="margin-bottom:16px">${esc(c.name||'+'+p)} · Outstanding ${fm(d)}</p>${fld('pa','Amount received',d,'number')}${sel('pm','Payment method',['Cash','UPI','Card'].map(m=>[m,m]),'Cash')}<div class="g2"><button class="btn g b" onclick="closeModal()">Cancel</button><button class="btn b" onclick="recPay('${esc(p)}')">Record payment</button></div>`,1)}
 function remind(p){const c=S.cust[p]||{};window.open(`https://wa.me/${waNum(p)}?text=${encodeURIComponent(`Hello ${c.name||''}, a friendly reminder from ${S.p.name}: a balance of ${fm(dueOf(p))} is pending.${S.p.upi?' Pay via '+S.p.upi+'.':''} Thank you!`)}`,'_blank')}
 function offer(p){const t=$('#of').value.trim();if(!t)return toast('Write an offer message first','er');window.open(`https://wa.me/${waNum(p)}?text=${encodeURIComponent(S.p.name+': '+t)}`,'_blank')}
